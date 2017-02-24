@@ -30,9 +30,9 @@ The installation of the userscript in Chrome is a three-step process.
  
 1. In order to enable the installation of userscripts in Chrome you will need to add the userscript host extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) from the Chrome Web Store.  
    ![Tampermonkey Extension](http://i.imgur.com/sgQfsAw.png)
-2. Confirm the installation of the Tampermonkey extension into Chrome.  
+2. Confirm the addition of the Tampermonkey extension into Chrome.  
    ![Confirming Tampermonkey](http://i.imgur.com/zA6zzKN.png)
-3. Next, open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link, which should turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it does only what we said it does, click the install button. 
+3. Open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link, which should turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it does only what we said it does, click the install button. 
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
 You may now return to CyTube and resume viewing normally.
