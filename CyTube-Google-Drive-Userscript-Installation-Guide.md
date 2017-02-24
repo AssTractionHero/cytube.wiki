@@ -1,6 +1,6 @@
 This guide will walk you through the installation of a userscript necessary to play media hosted by Google Drive on newer CyTube installations. If you already know what a userscript is, get it [here](https://cytu.be/js/cytube-google-drive.user.js?v=1.1.1).
 
-This userscript will work only if you connect to CyTube from <cytu.be> or www.cytu.be. Connections to other URLs are not supported by this script.
+This userscript will work only if you connect to CyTube from cytu.be or www.cytu.be. Connections to other URLs are not supported by this script.
 
 ***
 # Table of Contents
