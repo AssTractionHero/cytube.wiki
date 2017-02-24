@@ -1,3 +1,13 @@
-#Welcome to the wiki in AssTractionHero's Repository!#
+#Welcome to the wiki in AssTractionHero's GitHub Repository!#
+***
+# Table of Contents
+  1. [Purpose](#wiki-purpose)
+  2. [Google Drive Userscript for CyTube](#wiki-cytube-google-drive-userscript)
+***
+# Purpose
+The purpose of this wiki is mainly to be used as a sandbox for wiki pages that will potentially be used elsewhere. My current project is to clean up pages related to CyTube. This repository is only loosely associated with CyTube, and is not therefore not officially responsible for any misfeasance, malfeasance, or non-feasance that you may experience from using this as a reference.
 
+***
+# CyTube Google Drive Userscript
+This is an ongoing project to clarify and improve the style in a user guide.
 [CyTube Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/wiki/CyTube-Google-Drive-Userscript-Installation-Guide)
