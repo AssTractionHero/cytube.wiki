@@ -8,8 +8,7 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   2. [Chrome](#wiki-chrome)
   3. [Firefox](#wiki-firefox)
   4. [Troubleshooting] (#wiki-troubleshooting)
-  5. [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)
-  6. [Other browsers](#wiki-other-browsers)
+  5. [Other browsers](#wiki-other-browsers)
 
 ***
 # Purpose
