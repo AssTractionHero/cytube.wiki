@@ -10,5 +10,6 @@ The purpose of this wiki is mainly to be used as a sandbox for wiki pages that w
 
 ***
 # CyTube Google Drive Userscript
-This is an ongoing project to clarify and improve the style in a user guide.
+This is an ongoing project to clarify and improve the style in an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.
+
 [CyTube Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/wiki/CyTube-Google-Drive-Userscript-Installation-Guide)
