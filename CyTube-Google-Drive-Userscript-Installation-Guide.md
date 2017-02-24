@@ -7,7 +7,7 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   1. [Purpose](#wiki-purpose)
   2. [Chrome](#wiki-chrome)
   3. [Firefox](#wiki-firefox)
-  4. [Third-party cookies] (#wiki-third-party-cookies)
+  4. [Troubleshooting] (#wiki-troubleshooting)
   5. [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)
   6. [Other browsers](#wiki-other-browsers)
 
@@ -44,7 +44,9 @@ For Firefox, you can install the Tampermonkey addon from [here](https://addons.m
 The script is also compatible with [Greasemonkey](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/).
 
 ***
-# Third-party cookies
+# Troubleshooting
+
+## Third-party cookies
 In both the Chrome and the Firefox installations of the userscript, **it's important that your browser does not block third-party cookies**.
 
 In Chrome, that setting is found in **Settings: Show advanced settings... > Privacy: Content settings... > Cookies**, or from entering **chrome://settings/content** into the omnibox. Either the checkbox for **Block third-party cookies and site data** should be unchecked, or an exception for cytu.be should be made by clicking on the **Manage exceptions...** button.
@@ -55,8 +57,7 @@ In Firefox, the third-party cookies setting is found in **Options > Privacy: His
 
 ![](http://i.imgur.com/RQtbCnX.png)
 
-***
-# AdBlock and Privacy Badger
+## AdBlock and Privacy Badger
 Other extensions such as AdBlock and Privacy Badger may also block the necessary trackers for Google Drive media playback on CyTube, even if third-party cookies are not being blocked. Disabling the AdBlock or Privacy Badger extensions while on the CyTube site should fix this problem.
 
 ***
