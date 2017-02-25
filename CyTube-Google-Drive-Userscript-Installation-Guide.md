@@ -7,10 +7,9 @@ This userscript will work only if you connect to CyTube from cytu.be or www.cytu
   1. [Purpose](#wiki-purpose)
   2. [Chrome](#wiki-chrome)
   3. [Firefox](#wiki-firefox)
-  4. [Troubleshooting] (#wiki-troubleshooting)
-
-      a. [Third-party cookies] (#wiki-third-party-cookies)
-      b. [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)
+  4. [Troubleshooting] (#wiki-troubleshooting)  
+      a. [Third-party cookies] (#wiki-third-party-cookies)  
+      b. [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)  
   5. [Other browsers](#wiki-other-browsers)
 
 ***
