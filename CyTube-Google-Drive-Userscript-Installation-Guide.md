@@ -42,7 +42,7 @@ You may now return to CyTube and resume viewing normally.
 ***
 # Firefox
 
-The process for the installation of the userscript in Firefox is similar to the one for Chrome. The only difference is that the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) should be downloaded from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
+The process for the installation of the userscript in Firefox is similar to the one for Chrome. The only difference is that the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) userscript host extension add-on should be downloaded from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
 
 After the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) add-on is installed, open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link and click the dialog box to install it into Tampermonkey.
 
