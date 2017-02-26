@@ -10,7 +10,7 @@ If you already know what a userscript is, you can get it from this link to the [
   4. [Troubleshooting] (#wiki-troubleshooting)  
       4.1 [Third-party cookies] (#wiki-third-party-cookies)  
             4.1.1 [Chrome] (https://github.com/AssTractionHero/cytube/wiki/CyTube-Google-Drive-Userscript-Installation-Guide#chrome-1)  
-            4.1.2 [Firefox]  
+            4.1.2 [Firefox] (#wiki-#firefox-1) 
       4.2 [AdBlock and Privacy Badger] (#wiki-adblock-and-privacy-badger)  
   5. [Other browsers](#wiki-other-browsers)
 
