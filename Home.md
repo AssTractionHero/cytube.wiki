@@ -1,4 +1,4 @@
-#Welcome to the wiki in AssTractionHero's GitHub Repository!#
+#Welcome to the wiki in AssTractionHero's CyTube-related GitHub Repository!#
 ***
 # Table of Contents
   1. [Purpose](#wiki-purpose)
@@ -6,7 +6,7 @@
 
 ***
 # Purpose
-The purpose of this wiki is mainly to be used as a sandbox for wiki pages that will potentially be used elsewhere. My current project is to clean up pages related to CyTube. This repository is only loosely associated with CyTube, and is not therefore not officially responsible for any misfeasance, malfeasance, or non-feasance that you may experience from using this as a reference.
+The purpose of this wiki is mainly to be used as a sandbox for wiki pages that might potentially be used in https://github.com/calzoneman/sync/blob, the official repository for CyTube-related files. My current project is to clean up pages related to CyTube. This repository is only loosely associated with CyTube, and is not therefore not officially responsible for any misfeasance, malfeasance, or non-feasance that you may experience from using this as a reference.
 
 ***
 # CyTube Google Drive Userscript
