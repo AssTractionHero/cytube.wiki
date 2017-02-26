@@ -39,17 +39,17 @@ The installation of the userscript into Chrome is a three-step process:
 3. Finally, open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link, which will turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it does only what the developers say that it will do, click the **Install** button. 
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
-You may now return to CyTube and resume viewing Google Drive-hosted media normally. If you haven't logged-out of CyTube, you will either need to log-out and log back in again, or refresh the page to activate the userscript.
+You may now return to CyTube and resume viewing Google Drive-hosted media normally. If you haven't logged-out of CyTube, you will either need to logout and log back in again, or refresh the page to activate the userscript.
 
 ***
 # Firefox
 
 The process for the installation of the userscript into Firefox is similar to the one for Chrome:
 
- 1. Install the[Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) userscript host extension add-             on from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
+ 1. Install the[Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) userscript host add-on from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
  2. Open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link and click the **Install script** button in the dialog box to install it into Tampermonkey.
 
-Log-out and log back into CyTube, or refresh the page to activate the userscript.
+Logout and log back in to CyTube, or refresh the page to activate the userscript.
 
 The script is also compatible with [Greasemonkey](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/).
 
@@ -75,7 +75,5 @@ In Firefox, the third-party cookies setting is found in **Options > Privacy: His
 
 ## AdBlock and Privacy Badger
 Other extensions such as AdBlock and Privacy Badger may also block the necessary trackers for Google Drive media playback on CyTube, even if third-party cookies are not being blocked. Disabling the AdBlock or Privacy Badger extensions while on the CyTube site should fix this problem.
-
-***
 
 ***
