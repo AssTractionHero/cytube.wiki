@@ -2,7 +2,7 @@
 ***
 # Table of Contents
   1. [Purpose](#wiki-purpose)
-  2. [Google Drive Userscript for CyTube](#wiki-cytube-google-drive-userscript)
+  2. [Google Drive Userscript for CyTube](#wiki-cytube-google-drive-userscript-installation-guide)
 
 ***
 # Purpose
