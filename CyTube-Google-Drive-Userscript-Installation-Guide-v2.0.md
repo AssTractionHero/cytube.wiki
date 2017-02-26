@@ -32,7 +32,7 @@ changes, but it will now be potentially easier to fix.) This short script is ins
 
 The installation of the userscript into Chrome is a three-step process:
  
-1. First, in order to enable the installation of userscripts in Chrome you will need to add the userscript host extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) from the Chrome Web Store.  
+1. First, in order to enable the installation of userscripts in Chrome you will need to add the userscript host extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) from the [Chrome Web Store](https://chrome.google.com/webstore/category/extensions).
    ![Tampermonkey Extension](http://i.imgur.com/sgQfsAw.png)
 2. Second, confirm the addition of the Tampermonkey extension into Chrome by clicking on the **Add extension** button in the dialog box that appears.  
    ![Confirming Tampermonkey](http://i.imgur.com/zA6zzKN.png)
