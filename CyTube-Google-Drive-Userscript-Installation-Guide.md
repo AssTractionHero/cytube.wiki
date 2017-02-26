@@ -39,7 +39,7 @@ The installation of the userscript into Chrome is a three-step process:
 3. Finally, open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link, which will turn the tab into an installation dialog. Here you may review the source code of the userscript. Once you are satisfied it does only what the developers say that it will do, click the **Install** button. 
    ![Installing the userscript](http://i.imgur.com/fssRiFO.png)
 
-You may now return to CyTube and resume viewing normally.
+You may now return to CyTube and resume viewing Google Drive-hosted media normally. If you haven't logged-out of CyTube, you will either need to log-out and log back in again, or refresh the page to activate the userscript.
 
 ***
 # Firefox
