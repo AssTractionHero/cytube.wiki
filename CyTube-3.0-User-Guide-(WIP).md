@@ -6,7 +6,7 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
 
 **I want to know more about...**
 
-* [Registering and managing my user account](account-mgmt.md)
+* [Registering and managing my user account](https://github.com/calzoneman/sync/docs/account-mgmt.md)
 * [Available user preferences](user-settings.md)
 * [Adding subtitles to Google Drive videos](google-drive-subtitles.md)
 * [Managing chat filters](chat-filters.md)
