@@ -14,10 +14,10 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
 **I need help!**
 
 1. Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) and check whether that answers your question.
-2. If not, you can contact someone for help.  IRC support is provided on `irc.6irc.net #cytube` ([webchat](https://webchat.6irc.net/?channels=cytube) available) for http://cytu.be, http://synchtu.be, and general questions about using the software.  You will have the best results contacting someone in IRC if you're willing to wait for a bit, they are busy people. If nobody is available in IRC, or you want to speak privately, email one of the contacts on https://cytu.be/contact.
+2. If not, you can contact someone for help.  IRC support is provided on `irc.6irc.net #cytube` ([webchat](https://webchat.6irc.net/?channels=cytube) available) for https://cytu.be, http://synchtu.be, and general questions about using the software.  You will have the best results contacting someone in IRC if you're willing to wait for a bit, they are busy people. If nobody is available in IRC, or you want to speak privately, email one of the contacts on https://cytu.be/contact.
 
 ***
-## Table of Contents
+# Table of Contents
   1. [What's New](#wiki-whats-new)
   2. [Channel UI](#wiki-channel-ui)
   3. [Channel Management](#wiki-channel-management)
@@ -69,12 +69,14 @@ On the left are playlist controls:
   * **Manage playlists**: Save and load playlists from your user account
   * **Clear playlist**: Remove all videos from the playlist
   * **Shuffle playlist**: Randomize the order of the playlist and start playing from the top
-  * **Lock/Unlock playlist**: Toggle the locked status of the playlist.  Unlocked state is useful for allowing non-moderators to add videos to the playlist.  Exact open/locked permissions can be configured under the channel settings permissions editor
+  * **Lock/Unlock playlist**: Toggle the locked status of the playlist.  Unlocked state is useful for allowing non-moderators to add videos to the playlist.  Exact open / locked permissions can be configured under the channel settings permissions editor.
 
 On the right are video controls:
   * **Reload the video player**: Remove the current video and load it again (useful for dealing with playback issues)
   * **Retrieve playlist links**: Get a comma-separated list of all the videos in the playlist
   * **Voteskip**: Vote to skip the currently playing video.  If enough votes are counted, the next item in the playlist will immediately begin playing
+
+The **Retrieve playlist** button will not function if you do not have the proper permission to use it. The **Voteskip** button will not function if Voteskip is disabled for the channel.
 
 #### Playlist
 
@@ -119,6 +121,8 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
   * **Throttle chat**: Enables a flood filter that will limit how quickly a user can send chat messages
   * **# of messages allowed before throttling**: When Throttle chat is active, the number of messages a user can send with no time delay before the flood filter engages
   * **# of messages allowed per second**: After the above limit is exceeded, only this many messages are allowed per second.  Additional messages are ignored.
+  * **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Restrictions to new accounts can be disabled by setting it to `00:00`.
+  * **Delay before new accounts can post links in chat**: This sets a delay before a new account can post images in chat. Setting it to `00:00` disables this restriction.
 
 #### Admin Settings
 
