@@ -2,9 +2,9 @@
 
 This user guide is a work in progress rewrite of the old user guide.  If you notice something is missing, it probably hasn't been ported over from [here](https://github.com/calzoneman/sync/wiki/CyTube-3.0-User-Guide) yet.
 
-# Before you proceed...
+## Before you proceed...
 
-Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) to check if your question is answered there.
+Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) first to check if your question is answered there.
 
 ***
 # Table of Contents
@@ -12,11 +12,11 @@ Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Q
   2. [Registering a New Account] (#wiki-registering-a-new-account)
   3. [Channel UI](#wiki-channel-ui)
   4. [Channel Management](#wiki-channel-management)
-  5. [User settings](#wiki-user-settings)
+  5. [User Settings](#wiki-user-settings)
   6. [Chat Commands](#wiki-chat-commands)
   7. [Supported Media Providers](#wiki-supported-media-providers)
   8. [Adding Subtitles to Google Drive Videos](#wiki-adding-subtitles-to-google-drive-videos)
-  9. [Help/Support](#wiki-help--support)
+  9. [Help / Support](#wiki-help--support)
 
 ***
 ## What's new
@@ -41,20 +41,20 @@ Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Q
 
 ## Registering a New Account
 
-To register an account, click the **Account** dropdown on the top bar, then click **Register**. This option will only appear if you are not already logged in. When choosing a username, make sure it meets the following requirements:
+To register an account, click the **Account** dropdown on the top bar, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
 
 * Must be 1-20 characters long.
 * May only contain the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'.
 
-Be sure to pick a strong password that is both not easily guessable, and is not the same as your accounts on other websites. Entering an email address is optional, and will allow you to recover your account if you ever forget your password.
+Be sure to pick a strong password that is both not easily guessable, and is not the same as your accounts on other websites. Entering an email address is optional, however it will allow you to recover your account if you ever forget your password.
 
 #### Changing your Password or Email Address
 
-On the top bar of the website, click **Account**, then **Change Password/Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Note that this means you will no longer be able to receive password reset emails).
+On the top bar of the website, click **Account**, then **Change Password / Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Be aware that this means you will no longer be able to receive password reset emails.)
 
 #### Recovering an Account If You Lost the Password
 
-From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not added an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
+From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
 
 #### Account Profile
 
@@ -64,7 +64,7 @@ Each CyTube account can set a profile photo and short description. On the top ba
 
 ## Channel UI
 
-Each channel page consists of several basic sections: the chat box, the video, the playlist controls, the playlist, and the poll area.
+Each channel page consists of several basic sections: the chat box, the video port, the playlist controls, the playlist, and the poll area.
 
 #### Chat box
 
@@ -76,7 +76,7 @@ At the bottom, there is a chat input bar.  If you are not logged in, it will pro
 
 #### Playlist controls
 
-Below the video, there are 2 strips of buttons for playlist and video control.  Depending on your permission level, certain buttons may be disabled.  Hover over each button to see what it does.
+Below the video port, there are 2 strips of buttons for playlist and video control.  Depending on your permission level, certain buttons may be disabled.  Hover over each button to see what it does.
 
 On the left are playlist controls:
   * **Search for a video**: Search for a video title in the channel library or on YouTube.
@@ -92,40 +92,40 @@ On the right are video controls:
   * **Retrieve playlist links**: Get a comma-separated list of all the videos in the playlist.
   * **Voteskip**: Vote to skip the currently playing video.  If enough votes are counted, the next item in the playlist will immediately begin playing.
 
-The **Retrieve playlist** button will not function if you do not have the proper permission to use it. The **Voteskip** button will not function if Voteskip is disabled for the channel.
+The **Retrieve playlist links** button will not function if you do not have the proper permission to use it. The **Voteskip** button will not function if Voteskip is disabled for the channel.
 
 #### Playlist
 
-The playlist is a list of videos that will be played in order from top to bottom.  Each entry will display the title and duration of the video.  Each item has a few buttons to perform certain actions, the location of which depend on your user preferences.  Click and drag playlist items to rearrange the order.
+The playlist is a list of videos that will be played in order from top to bottom.  Each entry will display the title and duration of the video.  Each item has a few buttons to perform certain actions, the locations of which will depend on how your user preferences are set.  Click and drag playlist items to rearrange the order.
 
 Item actions:
   * **Play**: Immediately jump to this playlist item and begin playing.
   * **Queue Next**: Move this video to the next slot after the currently playing video.
-  * **Make Temporary/Permanent**: Toggle whether this video will be automatically removed from the playlist after playing once.
+  * **Make Temporary / Permanent**: Toggle whether this video will be automatically removed from the playlist after playing once.
   * **Delete**: Remove this item from the playlist.
 
 #### Poll area
 
-The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for you to select that option.  Each IP address can only vote once, and your vote is cleared when you leave the page.
+The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can only vote once, and your vote is cleared when you leave the page.
 
-The buttons next to each option will display the number of votes for that option.  If it displays **?**, then the poll opener has elected to hide the poll results until the poll is over.
+The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
 
 ***
 ## Channel Management
 
 You must be logged in to your account to manage your channels.
 
-### Registering
+### Registering a Channel
 
 Go to **Account -> Channels**.  On the right column, enter the desired channel name and click **Register**.  If that channel is not already registered to another account, it will be created and registered to your name.  The website administrator may limit the number of channels that can be registered to one account.
 
-### Deleting
+### Deleting a Channel
 
-Go to **Account -> Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans), and state information (playlist, configuration, MOTD, filters, etc) and is not reversible.  You will be asked to confirm your deletion.
+Go to **Account -> Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.
 
 ### Channel Settings
 
-From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows you to manage various aspects of your channel, explained below.
+From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows various aspects of your channel to be managed, explained below:
 
 #### General Settings
 
@@ -136,9 +136,9 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
   * **Auto-AFK Delay**: After this delay (in seconds) of a user sending no chat messages and not voteskipping, the user will be automatically marked as "AFK".
   * **Throttle chat**: Enables a flood filter that will limit how quickly a user can send chat messages.
   * **# of messages allowed before throttling**: When **Throttle chat** is active, this controls the number of messages a user can send with no time delay before the flood filter engages.
-  * **# of messages allowed per second**: After the above limit is exceeded, only this number of messages are allowed per second.  Additional messages are ignored.
-  * **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Restrictions to new accounts can be disabled by setting it to `00:00`.
-  * **Delay before new accounts can post links in chat**: This creates a delay before a new account can post images in chat. Setting it to `00:00` disables this restriction.
+  * **# of messages allowed per second**: After the threshold of the flood filter is exceeded, only this number of messages from a certain user are allowed per second.  Additional messages are ignored.
+  * **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Setting it to `00:00` disables this restriction.
+  * **Delay before new accounts can post links in chat**: This creates a delay before a new account can post URLs in chat. Setting it to `00:00` disables this restriction.
 
 #### Admin Settings
 
