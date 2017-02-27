@@ -116,7 +116,6 @@ Item actions:
 The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can vote only once, and your vote is cleared when you leave the page.
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
-***
 ## Channel Management
 You must be logged in to your account to manage your channels.
 
