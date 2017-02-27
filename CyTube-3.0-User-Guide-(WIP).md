@@ -4,18 +4,19 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
 
 # Before you go any further...
 
-## I want to know more about...
+**I want to know more about...**
 
-* [Registering and managing my user account](https://github.com/calzoneman/sync/docs/account-mgmt.md)
-* [Available user preferences](https://github.com/calzoneman/sync/docs/user-settings.md)
-* [Adding subtitles to Google Drive videos](https://github.com/calzoneman/sync/docs/google-drive-subtitles.md)
-* [Managing chat filters](https://github.com/calzoneman/sync/docs/chat-filters.md)
+* [Registering and managing my user account](account-mgmt.md)
+* [Available user preferences](user-settings.md)
+* [Adding subtitles to Google Drive videos](google-drive-subtitles.md)
+* [Managing chat filters](chat-filters.md)
 
-## I need help!
+**I need help!**
 
 1. Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) and check whether that answers your question.
-2. If not, you can contact someone for help.  IRC support is provided on `irc.6irc.net #cytube` ([webchat](https://webchat.6irc.net/?channels=cytube) available) for http://cytu.be, http://synchtu.be, and general questions about using the software.  If nobody is available on IRC, or you want to speak privately, email one of the contacts on https://cytu.be/contact.
+2. If not, you can contact someone for help.  IRC support is provided on `irc.6irc.net #cytube` ([webchat](https://webchat.6irc.net/?channels=cytube) available) for http://cytu.be, http://synchtu.be, and general questions about using the software.  You will have the best results contacting someone in IRC if you're willing to wait for a bit, they are busy people. If nobody is available in IRC, or you want to speak privately, email one of the contacts on https://cytu.be/contact.
 
+***
 ## Table of Contents
   1. [What's New](#wiki-whats-new)
   2. [Channel UI](#wiki-channel-ui)
@@ -25,6 +26,7 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
   6. [Supported Media Providers](#wiki-supported-media-providers)
   7. [Help/Support](#wiki-help--support)
 
+***
 ## What's new
   * UI Changes
     * Updated bootstrap to v3.0
@@ -40,9 +42,10 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
       * Permits more secure storage of authentication data
     * Changed account management system
   * New channel features
-    * Builtin emote support
+    * Built-in emote support
     * Private messaging
 
+***
 ## Channel UI
 
 Each channel page consists of several basic sections: the chat box, the video, the playlist controls, the playlist, and the poll area.
@@ -89,6 +92,7 @@ The poll area allows moderators to conduct polls.  When a moderator opens a poll
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, then the poll opener has elected to hide the poll results until the poll is over.
 
+***
 ## Channel Management
 
 You must be logged in to your account to manage your channels.
@@ -143,11 +147,11 @@ Filters will be applied in the order they are listed.  You can click and drag in
 
 The **Filter Links** checkbox controls whether this filter will be applied to links in chat.  By default, this is off, to prevent filters from breaking links pasted in chat by changing them.
 
-**Importing/Exporting filters** (New in CyTube 3.0)
+**Importing / Exporting filters** (New in CyTube 3.0)
 
 You can export and import your channel's filter list in order to back it up or transfer it to another room.  Clicking Export filter list will populate the textarea with a JSON-encoded list of filter data.  To import a filter list, paste the JSON data in the textbox and click Import filter list.  The import tool is very strict on format and will reject invalid filters, so please be careful to store the exported data verbatim.
 
-#### Edit / Emotes (New in CyTube 3.0)
+**Edit / Emotes** (New in CyTube 3.0)
 
 Channel emotes provides an easy way to replace certain words in chat with an image.  Each image will be rendered at a maximum of 200px by 200px.  If this is too large, you can use channel CSS to set the `max-width` and `max-height` properties of the `.channel-emote` CSS class, or you can scale your images before uploading them.  For example, if you want all emotes to have a maximum width and height of 70px:
 
@@ -177,7 +181,7 @@ The Javascript editor allows you to add up to 20,000 characters of inline Javasc
 
 The permissions editor provides a way for you to configure what rank is required to carry out certain actions.  Each permission option has a dropdown for selecting the minimum rank required to perform that action.
 
-Since there is sometimes some confusion over **Open Playlist** vs. **General Playlist**, I'll note the difference here:  When the playlist is unlocked (the button below the video is green with a checkmark), the Open Playlist Permissions will take precedence over the same permissions under General Playlist Permissions.
+Since there is sometimes some confusion over "Open Playlist" vs. "General Playlist", I'll note the difference here:  When the playlist is unlocked (the button below the video is green with a checkmark), the Open Playlist Permissions will take precedence over the same permissions under General Playlist Permissions.
 
 #### Edit / Moderators
 
@@ -191,8 +195,9 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 
 #### Log
 
-The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.).
+The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
 
+***
 ## User settings
 
 At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
@@ -293,6 +298,7 @@ Show a small message whenever a user joins the channel.
 
 When a user is shadowmuted, their chat is only visible to other shadowmuted users by default.  If you check this option, you will see messages from shadowmuted users, but dimmed and with a strikethrough.
 
+***
 ## Chat Commands
 
 ### Standard commands
@@ -329,9 +335,12 @@ By default, channels come with a few default chat filters that can be used for f
   * `` `message` `` - `message` (monospace, code text)
   * `~~message~~` - ~~message~~
 
+***
 ##  Supported Media Providers
 See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported).
 
+***
 ## Help / Support
 
 If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
+***
