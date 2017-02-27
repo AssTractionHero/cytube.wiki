@@ -43,8 +43,8 @@ Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Q
 
 To register an account, click the **Account** dropdown on the top bar, then click **Register**. This option will only appear if you are not already logged in. When choosing a username, make sure it meets the following requirements:
 
-* Must be 1-20 characters long
-* May only contain the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'
+* Must be 1-20 characters long.
+* May only contain the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'.
 
 Be sure to pick a strong password that is both not easily guessable, and is not the same as your accounts on other websites. Entering an email address is optional, and will allow you to recover your account if you ever forget your password.
 
@@ -79,30 +79,30 @@ At the bottom, there is a chat input bar.  If you are not logged in, it will pro
 Below the video, there are 2 strips of buttons for playlist and video control.  Depending on your permission level, certain buttons may be disabled.  Hover over each button to see what it does.
 
 On the left are playlist controls:
-  * **Search for a video**: Search for a video title in the channel library or on YouTube
-  * **Add from URL**: Paste a supported media link and add it to the playlist
-  * **Embed a custom frame**: Embed an `<iframe>` or `<object>` tag for media that is not officially supported
-  * **Manage playlists**: Save and load playlists from your user account
-  * **Clear playlist**: Remove all videos from the playlist
-  * **Shuffle playlist**: Randomize the order of the playlist and start playing from the top
+  * **Search for a video**: Search for a video title in the channel library or on YouTube.
+  * **Add from URL**: Paste a supported media link and add it to the playlist.
+  * **Embed a custom frame**: Embed an `<iframe>` or `<object>` tag for media that is not officially supported.
+  * **Manage playlists**: Save and load playlists from your user account.
+  * **Clear playlist**: Remove all videos from the playlist.
+  * **Shuffle playlist**: Randomize the order of the playlist and start playing from the top.
   * **Lock/Unlock playlist**: Toggle the locked status of the playlist.  Unlocked state is useful for allowing non-moderators to add videos to the playlist.  Exact open / locked permissions can be configured under the channel settings permissions editor.
 
 On the right are video controls:
-  * **Reload the video player**: Remove the current video and load it again (useful for dealing with playback issues)
-  * **Retrieve playlist links**: Get a comma-separated list of all the videos in the playlist
-  * **Voteskip**: Vote to skip the currently playing video.  If enough votes are counted, the next item in the playlist will immediately begin playing
+  * **Reload the video player**: Remove the current video and load it again (useful for dealing with playback issues.)
+  * **Retrieve playlist links**: Get a comma-separated list of all the videos in the playlist.
+  * **Voteskip**: Vote to skip the currently playing video.  If enough votes are counted, the next item in the playlist will immediately begin playing.
 
 The **Retrieve playlist** button will not function if you do not have the proper permission to use it. The **Voteskip** button will not function if Voteskip is disabled for the channel.
 
 #### Playlist
 
-The playlist is a list of videos that will be played in order from top to bottom.  Each entry will display the title and duration of the video.  Each item has a few buttons to perform certain actions, the location of which depends on your user preferences.  Click and drag playlist items to rearrange the order.
+The playlist is a list of videos that will be played in order from top to bottom.  Each entry will display the title and duration of the video.  Each item has a few buttons to perform certain actions, the location of which depend on your user preferences.  Click and drag playlist items to rearrange the order.
 
 Item actions:
-  * **Play**: Immediately jump to this playlist item and begin playing
-  * **Queue Next**: Move this video to the next slot after the currently playing video
-  * **Make Temporary/Permanent**: Toggle whether this video will be automatically removed from the playlist after playing once
-  * **Delete**: Remove this item from the playlist
+  * **Play**: Immediately jump to this playlist item and begin playing.
+  * **Queue Next**: Move this video to the next slot after the currently playing video.
+  * **Make Temporary/Permanent**: Toggle whether this video will be automatically removed from the playlist after playing once.
+  * **Delete**: Remove this item from the playlist.
 
 #### Poll area
 
@@ -129,33 +129,33 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
 
 #### General Settings
 
-  * **Convert URLs in chat to links**: If enabled, URLs entered into chat (e.g. http://google.com) will be converted to clickable hyperlinks
-  * **Allow voteskip**: If enabled, users may click the voteskip button to indicate a preference to skip the currently playing video
-  * **Voteskip ratio**: The proportion of votes from non-AFK users required to skip the current video.  The number of votes required is calculated as `ceil(voteskip ratio * number of non-AFK users)`
-  * **Max video length**: Specify the maximum duration of a playlist item.  Set this to `00:00:00` to allow unlimited length
-  * **Auto-AFK Delay**: After this many seconds of a user sending no chat messages and not voteskipping, the user will be automatically marked as "AFK"
-  * **Throttle chat**: Enables a flood filter that will limit how quickly a user can send chat messages
-  * **# of messages allowed before throttling**: When Throttle chat is active, the number of messages a user can send with no time delay before the flood filter engages
-  * **# of messages allowed per second**: After the above limit is exceeded, only this many messages are allowed per second.  Additional messages are ignored.
+  * **Convert URLs in chat to links**: If enabled, URLs entered into chat (e.g. http://google.com) will be converted to clickable hyperlinks.
+  * **Allow voteskip**: If enabled, users may click the voteskip button to indicate a preference to skip the currently playing video.
+  * **Voteskip ratio**: The proportion of votes from non-AFK users required to skip the current video.  The number of votes required is calculated as `ceil(voteskip ratio * number of non-AFK users)`.
+  * **Max video length**: Specify the maximum duration of a playlist item.  Set this to `00:00:00` to allow unlimited length.
+  * **Auto-AFK Delay**: After this delay (in seconds) of a user sending no chat messages and not voteskipping, the user will be automatically marked as "AFK".
+  * **Throttle chat**: Enables a flood filter that will limit how quickly a user can send chat messages.
+  * **# of messages allowed before throttling**: When **Throttle chat** is active, this controls the number of messages a user can send with no time delay before the flood filter engages.
+  * **# of messages allowed per second**: After the above limit is exceeded, only this number of messages are allowed per second.  Additional messages are ignored.
   * **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Restrictions to new accounts can be disabled by setting it to `00:00`.
-  * **Delay before new accounts can post links in chat**: This sets a delay before a new account can post images in chat. Setting it to `00:00` disables this restriction.
+  * **Delay before new accounts can post links in chat**: This creates a delay before a new account can post images in chat. Setting it to `00:00` disables this restriction.
 
 #### Admin Settings
 
-  * **Page title**: The title displayed on the browser window / tab
-  * **Password**: An optional password required for non-moderators to enter the room.  Leave blank to disable
-  * **External CSS**: URL to an external stylesheet to apply to the page
-  * **External Javascript**: URL to an external script to run on the page
-  * **List channel publicly**: When enabled, display the channel name on the index page.  Only active channels (channels with at least 1 user) will be displayed
+  * **Page title**: The title displayed on the browser window / tab.
+  * **Password**: An optional password required for non-moderators to enter the room.  Leave blank to disable.
+  * **External CSS**: URL to an external stylesheet to apply to the page.
+  * **External Javascript**: URL to an external script to run on the page.
+  * **List channel publicly**: When enabled, displays the channel name on the index page.  Only active channels (channels with at least 1 user) will be displayed.
 
 #### Edit / Chat Filters
 
-Chat filters provide a way for certain text to be recognized and changed in chat messages.  For example, it could be used to transform curse words to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the Emotes feature instead.
+Chat filters provide a way for certain text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the **Emotes** feature instead.
 
 **Adding a new filter**
 
-  * **Filter name**: A name to identify the filter.  For informational purposes only, but must be unique
-  * **Filter regex**: A regular expression describing the text to match
+  * **Filter name**: A name to identify the filter.  For informational purposes only, but must be unique.
+  * **Filter regex**: A regular expression describing the text to match.
   * **Flags**: A set of regular expression flags to apply.  `g` means to match all instances in the message (instead of just the first), `i` means to match without case sensitivity.
   * **Replacement**: The HTML that will replace the matched text.
 
@@ -163,17 +163,17 @@ See the MDN page for [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaS
 
 **Managing existing filters**
 
-Filters will be applied in the order they are listed.  You can click and drag individual filters to rearrange them.  The "Active" checkbox allows you to easily enable/disable individual filters.  Under the **Control** column, the left button with a list icon opens an editor to change the regular expression, flags, and replacement for a filter.  The red button with a trash icon will delete the filter.
+Filters will be applied in the order they are listed.  You can click and drag individual filters to rearrange them.  The "Active" checkbox allows you to easily enable / disable individual filters.  Under the **Control** column, the left button with a list icon opens an editor to change the regular expression, flags, and replacement for a filter.  The red button with a trashcan icon will delete the filter.
 
 The **Filter Links** checkbox controls whether this filter will be applied to links in chat.  By default, this is off, to prevent filters from breaking links pasted in chat by changing them.
 
 **Importing / Exporting filters** (New in CyTube 3.0)
 
-You can export and import your channel's filter list in order to back it up or transfer it to another room.  Clicking Export filter list will populate the textarea with a JSON-encoded list of filter data.  To import a filter list, paste the JSON data in the textbox and click Import filter list.  The import tool is very strict on format and will reject invalid filters, so please be careful to store the exported data verbatim.
+You can export and import your channel's filter list in order to back it up or transfer it to another channel.  Clicking Export filter list will populate the text area with a JSON-encoded list of filter data.  To import a filter list, paste the JSON data in the textbox and click **Import filter list**.  The import tool is very strict on format and will reject invalid filters, so please be careful to store the exported data verbatim.
 
 **Edit / Emotes** (New in CyTube 3.0)
 
-Channel emotes provides an easy way to replace certain words in chat with an image.  Each image will be rendered at a maximum of 200px by 200px.  If this is too large, you can use channel CSS to set the `max-width` and `max-height` properties of the `.channel-emote` CSS class, or you can scale your images before uploading them.  For example, if you want all emotes to have a maximum width and height of 70px:
+The channel **Emotes** feature provides an easy way to replace certain words in chat with an image.  Each image will be rendered at a maximum of 200px by 200px.  If this is too large, you can use channel CSS to set the `max-width` and `max-height` properties of the `.channel-emote` CSS class, or you can scale your images before uploading them.  For example, if you want all emotes to have a maximum width and height of 70px, you would include this in your CSS:
 
 ```css
 .channel-emote
@@ -183,19 +183,19 @@ Channel emotes provides an easy way to replace certain words in chat with an ima
 }
 ```
 
-The emote editing interface is similar to chat filters, except the emote names are automatically converted from plain text to regular expressions.  Click on the text containing the image URL to change the image for an emote.
+The emote editing interface is similar to the one for chat filters, except the emote names are automatically converted from plain text to regular expressions.  Click on the text containing the image URL to change the image for an emote.
 
 #### Edit / MOTD
 
-The MOTD is a block at the top of the page where you can display a Message of the Day to your channel, for example a header image, rules, or important announcements.  The MOTD editor accepts HTML formatting, but will filter out any attempts to execute Javascript.
+The MOTD is a block at the top of the page where you can display a Message of the Day to your channel, for example: a header image, rules, or important announcements.  The MOTD editor accepts HTML formatting, but will filter out any attempts to execute JavaScript.
 
 #### Edit / CSS
 
-The CSS editor allows you to add up to 20,000 characters of inline CSS (as opposed to External CSS, which requires you to host the file elsewhere).  Use this to apply custom styles or colors to your channel.
+The CSS editor allows you to add up to 20,000 characters of inline CSS (as opposed to External CSS, which requires you to host the file elsewhere.)  Use this to apply custom styles or colors to your channel.
 
-#### Edit / Javascript
+#### Edit / JavaScript
 
-The Javascript editor allows you to add up to 20,000 characters of inline Javascript (as opposed to External Javascript, which requires you to host the file elsewhere).  Use this to run Javascript on your page, for example to make layout changes to the page or add your own timer.
+The JavaScript editor allows you to add up to 20,000 characters of inline JavaScript (as opposed to External JavaScript, which requires you to host the file elsewhere.)  Use this to run JavaScript on your page, for example: to make layout changes to the page or add your own timer.
 
 #### Edit / Permissions
 
@@ -205,13 +205,13 @@ Since there is sometimes some confusion over "Open Playlist" vs. "General Playli
 
 #### Edit / Moderators
 
-This menu allows you to manage the moderators of the channel.  To add a new moderator, enter their username in the text field and click **+Mod** for moderator rank, **+Admin** for channel admin rank, or **+Owner** for channel owner rank.  Moderators have most channel moderation permissions (by default), channel admins have additional permissions such as promoting users to moderators and editing certain channel settings, and channel owners are equivalent to channel admins except they can also promote and demote administrators and owners.
+This menu allows you to manage the moderators of the channel.  To add a new moderator, enter their username in the text field and click **+Mod** for moderator rank, **+Admin** for channel admin rank, or **+Owner** for channel owner rank.  Moderators have most channel moderation permissions (by default,) channel admins have additional permissions such as promoting users to moderators and editing certain channel settings, and channel owners are equivalent to channel admins except they can also promote and demote administrators and owners.
 
-In the moderator list, you can use the Edit dropdown to change a user's rank, or remove them from the moderator list.  This dropdown will be disabled for users who have a rank lower than yours.
+In the moderator list, you can use the **Edit** dropdown to change a user's rank, or remove them from the moderator list.  You may not promote or demote a user that's equal to or greater than your own rank.
 
 #### Ban list
 
-The ban list shows a table of ban entries for the channel.  Each entry consists of a name, partially obscured IP address (or `*` if only the username was banned), the name of the moderator who added the ban, and optionally a note on why the ban was added.  Hover over a row to reveal the ban reason.
+The ban list shows a table of ban entries for the channel.  Each entry consists of a name, partially obscured IP address (or `*` if only the username was banned), the name of the moderator who added the ban, and optionally a note on why the ban was added.  Hovering over a row will reveal the ban reason.
 
 #### Log
 
@@ -234,11 +234,11 @@ The layout selector changes how the elements on the page are positioned and size
 
 #### Ignore Channel CSS
 
-CyTube includes the ability to style channels with CSS.  However, you can use this option to override these changes and use the default CSS.
+CyTube includes the ability to style channels with CSS, you can use this option to override these changes and use the default CSS.
 
 #### Ignore Channel JavaScript
 
-This is analagous to Ignore Channel CSS.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
+This is analagous to **Ignore Channel CSS**.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
 
 ### Playback
 
@@ -248,15 +248,11 @@ This checkbox controls whether or not your video will be synchronized with the s
 
 #### Synch threshold
 
-This is the number of seconds representing how close your video will be synchronized with the server.  For example, with the default value (2), your video will only be forced to re-sync if it is at least 2 seconds ahead or behind the server.  Smaller values indicate more accurate synchronization, but may cause a lot of unnecessary seeking interrupting the video.  If you're having trouble with a slow connection, you may want to increase this setting to 5 or 10 seconds.
+This is the number of seconds representing how close your video will be synchronized with the server.  For example, with the default value (2), your video will be forced to re-sync only if it is at least 2 seconds ahead or behind the server.  Smaller values indicate more accurate synchronization, but may cause interruptions in the video due to inadequate buffering.  If you're having trouble with a slow connection, you may want to increase this setting to 5 or 10 seconds.
 
 #### Set wmode=transparent
 
-The `wmode=transparent` parameter on the video player allows elements to be rendered over the video like normal.  However, on some implementations of Flash (e.g. Linux), this is extremely laggy, so I added this option to force an opaque `wmode`.
-
-#### Use Flash for h.264 playback
-
-Since Vimeo banned cytu.be from embeds, Vimeo playback is currently supported via direct links to h.264 encoded video files.  Some browsers, including Chrome and as of version 29, Firefox, support native h.264 playback via the `<video>` tag.  However, others must rely on a third-party Flash plugin to decode the video.  CyTube attempts to autodetect whether your browser supports native playback, but if Vimeo videos aren't loading, you can try manually enabling this setting.
+The `wmode=transparent` parameter on the video player allows elements to be rendered over the video like normal.  However, on some implementations of Flash (e.g. Linux,) this is extremely laggy, so I added this option to force an opaque `wmode`.
 
 #### Remove the video player
 
@@ -270,7 +266,7 @@ Instead of "Play / Queue Next / Make Temporary / Delete" buttons being visible o
 
 This is a legacy feature for people who prefer the icon-style playlist buttons from CyTube 1.0.
 
-#### Default YouTube quality
+#### Quality Preference
 
 This dropdown allows you to select the quality parameter passed to the player when it loads a video.
 
@@ -282,7 +278,7 @@ If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each
 
 #### Sort userlist by rank
 
-If enabled, all admins will be sorted to the top of the userlist, followed by moderators, followed by regular users, followed by guests.  Within each rank group, names are sorted in alphabetical order.
+If enabled, all admins will be sorted to the top of the userlist, followed in order by moderators, regular users, and guests.  Within each rank group, names are sorted in alphabetical order.
 
 #### Sort AFKers to bottom
 
@@ -292,13 +288,17 @@ If enabled, users marked as AFK will appear at the bottom of the userlist.
 
 This option controls whether the page title will flash (alternates between chatroom title and `*Chat*`) when certain conditions occur.  If set to 'always', it will flash on every new message.  If set to 'only when I am mentioned or PMed', it will only flash if your name is present in the message, or the message is a PM.  If set to 'never', the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
 
-#### Blink page title on new messages
+#### Notification sound on new messages
 
 Same as above, but for playing a notification sound.
 
 #### Add a send button to chat
 
 This adds an extra button below the chat box you can click to send a message.  This is for devices with soft keyboards that don't have an enter key (because apparently those exist?)
+
+#### Tab Completion method
+
+This selects how tab completion behaves when used to autocomplete a string in chat with the `Tab` key, such as a username or emote tag. You can set it to cycle through all matches, or use the longest unique match that is found. 
 
 ### Moderator
 
@@ -312,7 +312,7 @@ Shows a notification in chat whenever a user joins the channel.
 
 #### Show shadowmuted messages
 
-If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator (rank 2) and above only.
+If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, only to moderator rank (rank 2) and above.
 
 ***
 ## Chat Commands
@@ -321,25 +321,25 @@ If this option is checked, the chat of shadowmuted users is visible, subdued and
 
   * `/me <message>` - Sends a message as an action, for example *calzoneman gets a snack*.
   * `/sp <message>` - Hides a message in a hover-to-expose spoiler box.
-  * `/afk` - Toggles your AFK status.  You will automatically be marked not AFK after sending a chat message or voteskipping the video.
+  * `/afk` - Toggles your AFK status.  You will automatically be unmarked as AFK after sending a chat message or voteskipping the video.
 
 ### Moderator commands
   * `/say <message>` - Sends a message in big red text.
   * `/poll <title>,<option1>,<option2>,...` - Opens a new poll (this is from before the New Poll button was added).
   * `/hpoll <title>,<option1>,<option2>,...` - Same as above, but hides poll results.
   * `/mute <user>` - Mutes a user from sending chat messages.
-  * `/smute <user>` - Shadow mutes a user.  They will still receive their own chat messages, but nobody else will and they will not appear muted except to moderators.
+  * `/smute <user>` - Shadowmutes a user.  They will still receive their own chat messages but nobody else will see them, and they will not appear muted except to moderators.
   * `/unmute <user>` - Unmutes a user.  This will unmute both muted and smuted users.
-  * `/kick <user> [<reason>]` - Kicks a user, optionally providing a kick reason
+  * `/kick <user> [<reason>]` - Kicks a user, optionally providing a kick reason.
   * `/kickanons` - Kicks all anonymous users from the channel
-  * `/ban <user> [<reason>]` - Bans a user by name, optionall providing a ban reason
+  * `/ban <user> [<reason>]` - Bans a user by name, optionally providing a ban reason.
   * `/ipban <user> [<reason>]` - Bans a user and all IP addresses they've used in the past month, optionally providing a ban reason.
-  * `/ipban <user> range [<reason>]` - Bans an IP range (/24 block for IPv4 or /64 block for IPv6)
-  * `/ipban <user> wrange [<reason>]` - Bans a wider IP range (/16 block for IPv4, /48 block for IPv6)
+  * `/ipban <user> range [<reason>]` - Bans an IP range (/24 block for IPv4 or /64 block for IPv6.)
+  * `/ipban <user> wrange [<reason>]` - Bans a wider IP range (/16 block for IPv4, /48 block for IPv6.)
   * `/clear` - Clears the chat buffer.
   * `/clean <user>` - Removes all playlist entries from the given user.
   * `/cleantitle <title>` - Removes all playlist entries that match the given title.
-  * `/d <message>` - Calls a drink with the given message
+  * `/d <message>` - Calls a drink with the given message.
   * `/d# [<message>]` - Calls # drinks, optionally with a message.  # can be positive or negative.
 
 ### Default formatting
@@ -353,13 +353,13 @@ By default, channels come with a few default chat filters that can be used for f
 
 ***
 ##  Supported Media Providers
-See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported).
+See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported) for a list of supported media providers.
 
 ***
 ## Adding Subtitles to Google Drive Videos
 
 1. Upload your video to Google Drive.
-2. Right click the video in Google Drive and click **Manage caption tracks**.
+2. Right-click the video in Google Drive and click **Manage caption tracks**.
 3. Click **Add new captions or transcripts**.
 4. Upload a supported subtitle file.
    * I have verified that Google Drive will accept .srt and .vtt subtitles. It might accept others as well, but I have not tested them.
