@@ -8,15 +8,32 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
 
 ***
 # Table of Contents
-  1. [What's New](#wiki-whats-new)
-  2. [Registering a New Account] (#wiki-registering-a-new-account)
-  3. [Channel UI](#wiki-channel-ui)
-  4. [Channel Management](#wiki-channel-management)
-  5. [User Settings](#wiki-user-settings)
-  6. [Chat Commands](#wiki-chat-commands)
-  7. [Supported Media Providers](#wiki-supported-media-providers)
-  8. [Adding Subtitles to Google Drive Videos](#wiki-adding-subtitles-to-google-drive-videos)
-  9. [Help / Support](#wiki-help--support)
+1. [What's New](#wiki-whats-new)
+2. [Registering a New Account](#wiki-registering-a-new-account)  
+      2.1. [Account Profile](#wiki-account-profile)  
+      2.2. [Changing your Password or Email Address](#wiki-changing-your-password-or-email-address)  
+      2.3. [Recovering an Account If You Lost The Password](#wiki-recovering-an-account-if-you-lost-the-password)  
+3. [Channel UI](#wiki-channel-ui)  
+     3.1. [Chat Box](#wiki-chat-box)  
+     3.2. [Playlist Controls](#wiki-playlist-controls)  
+     3.3. [Playlist](#wiki-playlist)  
+     3.4. [Poll Area](#wiki-poll-area)  
+4. [Channel Management](#wiki-channel-management)  
+     4.1. [Registering a Channel](#wiki-registering-a-channel)  
+     4.2. [Deleting a Channel](#wiki-deleting-a-channel)  
+     4.3. [Channel Settings](#wiki-channel-settings)  
+5. [User Settings](#wiki-user-settings)  
+     5.1. [General](#wiki-general)  
+     5.2. [Playback](#wiki-playback)  
+     5.3. [Chat](#wiki-chat)  
+     5.4. [Moderator](#wiki-moderator)  
+6. [Chat Commands](#wiki-chat-commands)  
+     6.1. [Standard Commands](#wiki-standard-commands)  
+     6.2. [Moderator Commands](#wiki-moderator-commands)  
+     6.3. [Default Formatting](#wiki-default-formatting)  
+7. [Supported Media Providers](#wiki-supported-media-providers)
+8. [Adding Subtitles to Google Drive Videos](#wiki-adding-subtitles-to-google-drive-videos)
+9. [Help / Support](#wiki-help--support)
 
 ***
 ## What's new
@@ -110,15 +127,15 @@ The poll area allows moderators to conduct polls.  When a moderator opens a poll
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
 
 ***
-## Channel Management
+### Channel Management
 
 You must be logged in to your account to manage your channels.
 
-### Registering a Channel
+#### Registering a Channel
 
 In the navigation bar at the top of the page click on **Account** then click on **Channels**.  In the right column, enter the desired channel name and click **Register**.  If that channel is not already registered to another account, it will be created and registered to your name.  The website administrator may limit the number of channels that can be registered to one account.
 
-### Deleting a Channel
+#### Deleting a Channel
 
 In the navigation bar at the top of the page click on **Account** then click on **Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.
 
@@ -217,7 +234,7 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
 
 ***
-## User settings
+## User Settings
 
 At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
 
@@ -316,13 +333,13 @@ If this option is checked, the chat of shadowmuted users is visible, subdued and
 ***
 ## Chat Commands
 
-### Standard commands
+#### Standard Commands
 
   * `/me <message>` - Sends a message as an action, for example *calzoneman gets a snack*.
   * `/sp <message>` - Hides a message in a hover-to-expose spoiler box.
   * `/afk` - Toggles your AFK status.  You will automatically be unmarked as AFK after sending a chat message or voteskipping a video.
 
-### Moderator commands
+#### Moderator Commands
   * `/say <message>` - Sends a message in big red text.
   * `/poll <title>,<option1>,<option2>,...` - Opens a new poll (this is from before the New Poll button was added).
   * `/hpoll <title>,<option1>,<option2>,...` - Same as above, but hides poll results.
@@ -341,7 +358,7 @@ If this option is checked, the chat of shadowmuted users is visible, subdued and
   * `/d <message>` - Calls a drink with the given message.
   * `/d# [<message>]` - Calls # drinks, optionally with a message.  # can be positive or negative.
 
-### Default formatting
+#### Default formatting
 
 By default, channels come with a few default chat filters that can be used for formatting:
 
