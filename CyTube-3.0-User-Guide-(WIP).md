@@ -55,7 +55,6 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
     * Private messaging
 
 ***
-
 ## Registering a New Account
 
 To register an account, click the **Account** dropdown on the navigation bar at the top of the page, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
@@ -77,7 +76,7 @@ On the top navigation bar of the page, click **Account**, then **Change Password
 #### Recovering an Account If You Lost the Password
 
 From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
-
+***
 ## Channel UI
 
 Each channel page consists of several basic sections: the chat box, the video port, the playlist controls, the playlist, and the poll area.
@@ -86,9 +85,9 @@ Each channel page consists of several basic sections: the chat box, the video po
 
 The chat box allows you to communicate with the other users in the channel.  At the top, there is a bar with the number of connected users.  Clicking this will hide the userlist to expand the message area.
 
-The userlist consists of all the names of users in the channel who are logged in.  Right-click on a name to see a pop up available actions for that user.  If you are not a moderator, you can ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
+The userlist consists of all the names of users in the channel who are logged in.  Right-click on a name to see a pop up with available actions for that user.  If you are not a moderator, you can choose only either to ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
 
-At the bottom, there is a chat input bar.  If you are not logged in, it will prompt you to choose a guest name.  After logging in, simply type your message in the input box and press enter to send it.  Certain types of messages will be interpreted as commands, which will be covered below in [Chat Commands](#wiki-chat-commands).
+At the bottom, there is a chat input bar.  If you are not logged in, it will prompt you to choose a guest name. If you do not choose a name, after a short period one will be chosen for you. After logging in, simply type your message in the input box and press enter to send it.  Certain types of messages will be interpreted as commands, which will be covered below in [Chat Commands](#wiki-chat-commands).
 
 #### Playlist controls
 
@@ -125,9 +124,8 @@ Item actions:
 The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can vote only once, and your vote is cleared when you leave the page.
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
-
 ***
-### Channel Management
+## Channel Management
 
 You must be logged in to your account to manage your channels.
 
@@ -138,8 +136,8 @@ In the navigation bar at the top of the page click on **Account** then click on 
 #### Deleting a Channel
 
 In the navigation bar at the top of the page click on **Account** then click on **Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.
-
-### Channel Settings
+***
+## Channel Settings
 
 From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows various aspects of your channel to be managed, explained below:
 
@@ -168,7 +166,7 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
 
 Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the **Emotes** feature instead.
 
-**Adding a new filter**
+#### Adding a new filter
 
   * **Filter name**: A name to identify the filter.  For informational purposes only, but must be unique.
   * **Filter regex**: A regular expression describing the text to match.
@@ -177,17 +175,17 @@ Chat filters provide a way for specific text to be recognized and changed in cha
 
 See the MDN page for [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) for reference on Regular Expressions and flags.
 
-**Managing existing filters**
+#### Managing existing filters
 
 Filters will be applied in the order they are listed.  You can click and drag individual filters to rearrange them.  The "Active" checkbox allows you to easily enable / disable individual filters.  Under the **Control** column, the left button with a list icon opens an editor to change the regular expression, flags, and replacement for a filter.  The red button with a trashcan icon will delete the filter.
 
 The **Filter Links** checkbox controls whether this filter will be applied to links in chat.  By default, this is off, to prevent filters from breaking links pasted in chat by changing them.
 
-**Importing / Exporting filters** (New in CyTube 3.0)
+#### Importing / Exporting filters (New in CyTube 3.0)
 
 You can export and import your channel's filter list in order to back it up or transfer it to another channel.  Clicking Export filter list will populate the text area with a JSON-encoded list of filter data.  To import a filter list, paste the JSON data in the textbox and click **Import filter list**.  The import tool is very strict on format and will reject invalid filters, so please be careful to store the exported data verbatim.
 
-**Edit / Emotes** (New in CyTube 3.0)
+#### Edit / Emotes (New in CyTube 3.0)
 
 The channel **Emotes** feature provides an easy way to replace certain words in chat with an image.  Each image will be rendered at a maximum of 200px by 200px.  If this is too large, you can use channel CSS to set the `max-width` and `max-height` properties of the `.channel-emote` CSS class, or you can scale your images before uploading them.  For example, if you want all emotes to have a maximum width and height of 70px, you would include this in your CSS:
 
