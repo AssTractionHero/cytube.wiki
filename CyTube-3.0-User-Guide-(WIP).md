@@ -164,7 +164,7 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
 
 #### Edit / Chat Filters
 
-Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the **Emotes** feature instead.
+Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the [Emotes](#wiki-edit--emotes-new-in-cytube-30) feature instead.
 
 #### Adding a new filter
 
@@ -244,7 +244,7 @@ The theme selector allows you to choose a different colorscheme for the site.  B
 
 #### Layout
 
-The layout selector changes how the elements on the page are positioned and sized.  **Compact** and **Fluid** have chat on the left, video on the right, and polls and the playlist below.  **Synchtube** and **Synchtube + Fluid** are the same as **Compact** and **Fluid** except reversed- chat is on the right with video on the left.  **Fluid** and **Synchtube + Fluid** will expand the chat and video to fill the width of your screen, whereas **Compact** has a static size.  **HD** places video on top, then the playlist and chat side by side, then polls below chat.
+The layout selector changes how the elements on the page are positioned and sized.  **Compact** and **Fluid** have chat on the left, video on the right, and polls and the playlist below.  **Synchtube** and **Synchtube + Fluid** are the same as **Compact** and **Fluid** except reversed -- chat is on the right with video on the left.  **Fluid** and **Synchtube + Fluid** will expand the chat and video to fill the width of your screen, whereas **Compact** has a static size.  **HD** places video on top, then the playlist and chat side by side, then polls below chat.
 
 #### Ignore Channel CSS
 
