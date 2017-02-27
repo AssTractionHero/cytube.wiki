@@ -46,7 +46,7 @@ You may now return to CyTube and resume viewing Google Drive-hosted media normal
 
 The process for the installation of the userscript into Firefox is similar to the one for Chrome:
 
- 1. Install the[Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) userscript host add-on from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
+ 1. Install the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) userscript host add-on from [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/).
  2. Open the [CyTube Google Drive userscript](https://cytu.be/js/cytube-google-drive.user.js?v=1.1) link and click the **Install script** button in the dialog box to install it into Tampermonkey.
 
 Logout and log back in to CyTube, or refresh the page to activate the userscript.
