@@ -71,7 +71,7 @@ Each CyTube account can set a profile photo and short description. On the naviga
 
 #### Changing your Password or Email Address
 
-On the top navigation bar of the page, click **Account**, then **Change Password / Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Be aware that this means you will no longer be able to receive password reset emails.)
+On the navigation bar at the top of the page click **Account**, then **Change Password / Email**. You must provide your current password in order to change either of these settings. You can leave the email address box blank if you wish to remove the email address from your account. (Be aware that this means you will no longer be able to receive password reset emails.)
 
 #### Recovering an Account If You Lost the Password
 
