@@ -2,29 +2,21 @@
 
 This user guide is a work in progress rewrite of the old user guide.  If you notice something is missing, it probably hasn't been ported over from [here](https://github.com/calzoneman/sync/wiki/CyTube-3.0-User-Guide) yet.
 
-# Before you go any further...
+# Before you proceed...
 
-**I want to know more about...**
-
-* [Registering and managing my user account](cytube/account-mgmt.md)
-* [Available user preferences](cytube/user-settings.md)
-* [Adding subtitles to Google Drive videos](cytube/google-drive-subtitles.md)
-* [Managing chat filters](chat-filters.md)
-
-**I need help!**
-
-1. Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) and check whether that answers your question.
-2. If not, you can contact someone for help.  IRC support is provided on `irc.6irc.net #cytube` ([webchat](https://webchat.6irc.net/?channels=cytube) available) for https://cytu.be, http://synchtu.be, and general questions about using the software.  You will have the best results contacting someone in IRC if you're willing to wait for a bit, they are busy people. If nobody is available in IRC, or you want to speak privately, email one of the contacts on https://cytu.be/contact.
+Please read the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) to check if your question is answered there.
 
 ***
 # Table of Contents
   1. [What's New](#wiki-whats-new)
-  2. [Channel UI](#wiki-channel-ui)
-  3. [Channel Management](#wiki-channel-management)
-  4. [User settings](#wiki-user-settings)
-  5. [Chat Commands](#wiki-chat-commands)
-  6. [Supported Media Providers](#wiki-supported-media-providers)
-  7. [Help/Support](#wiki-help--support)
+  2. [Registering a New Account] (#wiki-registering-a-new-account)
+  3. [Channel UI](#wiki-channel-ui)
+  4. [Channel Management](#wiki-channel-management)
+  5. [User settings](#wiki-user-settings)
+  6. [Chat Commands](#wiki-chat-commands)
+  7. [Supported Media Providers](#wiki-supported-media-providers)
+  8. [Adding Subtitles to Google Drive Videos](#wiki-adding-subtitles-to-google-drive-videos)
+  9. [Help/Support](#wiki-help--support)
 
 ***
 ## What's new
@@ -46,6 +38,30 @@ This user guide is a work in progress rewrite of the old user guide.  If you not
     * Private messaging
 
 ***
+
+## Registering a New Account
+
+To register an account, click the **Account** dropdown on the top bar, then click **Register**. This option will only appear if you are not already logged in. When choosing a username, make sure it meets the following requirements:
+
+* Must be 1-20 characters long
+* May only contain the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'
+
+Be sure to pick a strong password that is both not easily guessable, and is not the same as your accounts on other websites. Entering an email address is optional, and will allow you to recover your account if you ever forget your password.
+
+#### Changing your Password or Email Address
+
+On the top bar of the website, click **Account**, then **Change Password/Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Note that this means you will no longer be able to receive password reset emails).
+
+#### Recovering an Account If You Lost the Password
+
+From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not added an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
+
+#### Account Profile
+
+Each CyTube account can set a profile photo and short description. On the top bar, click **Account**, then **Profile**. You can then enter the URL of a profile image (a .gif, .jpg, or .png,) and enter a short text blurb that will be displayed when users hover over your name in the chat username list.  
+
+**Important**: this is publicly visible to anyone, so don't use a private photo or include private information in your description.
+
 ## Channel UI
 
 Each channel page consists of several basic sections: the chat box, the video, the playlist controls, the playlist, and the poll area.
@@ -54,9 +70,9 @@ Each channel page consists of several basic sections: the chat box, the video, t
 
 The chat box allows you to communicate with the other users in the channel.  At the top, there is a bar with the number of connected users.  Clicking this will hide the userlist to expand the message area.
 
-The userlist consists of all the names of users in the channel who are logged in.  Right click a name to pop up available actions for that user.  If you are not a moderator, you can ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
+The userlist consists of all the names of users in the channel who are logged in.  Right-click on a name to pop up available actions for that user.  If you are not a moderator, you can ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
 
-At the bottom, there is a chat input bar.  If you are not logged in, it will prompt you to choose a guest name.  After logging in, simply type your message in the input box and press enter to send it.  Certain types of messages will be interpreted as commands, which will be covered below.
+At the bottom, there is a chat input bar.  If you are not logged in, it will prompt you to choose a guest name.  After logging in, simply type your message in the input box and press enter to send it.  Certain types of messages will be interpreted as commands, which will be covered below in [Chat Commands](#wiki-chat-commands).
 
 #### Playlist controls
 
@@ -224,10 +240,6 @@ CyTube includes the ability to style channels with CSS.  However, you can use th
 
 This is analagous to Ignore Channel CSS.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
 
-#### Encrypt connection with SSL
-
-This option is deprecated.  Instead, the client will automatically connect using SSL if the server supports it.
-
 ### Playback
 
 #### Synchronize video playback
@@ -292,15 +304,15 @@ This adds an extra button below the chat box you can click to send a message.  T
 
 #### Show name color
 
-Color your username when you send a chat message, based on your rank.
+Colors your username when you send a chat message, based on your rank.
 
 #### Show join messages
 
-Show a small message whenever a user joins the channel.
+Shows a notification in chat whenever a user joins the channel.
 
 #### Show shadowmuted messages
 
-When a user is shadowmuted, their chat is only visible to other shadowmuted users by default.  If you check this option, you will see messages from shadowmuted users, but dimmed and with a strikethrough.
+If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator (rank 2) and above only.
 
 ***
 ## Chat Commands
@@ -344,7 +356,25 @@ By default, channels come with a few default chat filters that can be used for f
 See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported).
 
 ***
+## Adding Subtitles to Google Drive Videos
+
+1. Upload your video to Google Drive.
+2. Right click the video in Google Drive and click **Manage caption tracks**.
+3. Click **Add new captions or transcripts**.
+4. Upload a supported subtitle file.
+   * I have verified that Google Drive will accept .srt and .vtt subtitles. It might accept others as well, but I have not tested them.
+
+Once you have uploaded your subtitles, they should be available the next time the video is refreshed by CyTube (either restart it or delete the playlist item and add it again.) In the video frame you should see a speech bubble icon in the controls, which will pop up a menu of available subtitle tracks.
+
+### Limitations
+
+* Google Drive converts the subtitles you upload into a custom format which loses some information from the original captions. For example, annotations for who is speaking are not preserved.
+* As far as I know, Google Drive is not able to automatically detect when subtitle tracks are embedded within the video file. You must upload the subtitles separately (there are plenty of tools to extract captions / subtitles from .mkv and .mp4 files.)
+
+***
 ## Help / Support
 
 If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
+
+Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
 ***
