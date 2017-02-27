@@ -41,22 +41,21 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
 
 ## Registering a New Account
 
-To register an account, click the **Account** dropdown on the top bar, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
+To register an account, click the **Account** dropdown on the navigation bar at the top of the page, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
 
-* Must be 1-20 characters long.
-* May only contain the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'.
+* It must be 1-20 characters long.
+* It may contain only the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'.
 
-Be sure to pick a strong password that is both not easily guessable, and is not the same as your accounts on other websites. Entering an email address is optional, however it will allow you to recover your account if you ever forget your password.
+Be sure to pick a strong password that is both not easily guessable and is not the same as your accounts on other websites. Entering an email address is optional, however it will allow you to recover your account if you ever forget your password.
 
 #### Account Profile
 
-Each CyTube account can set a profile photo and short description. On the top bar, click **Account**, then **Profile**. You can then enter the URL of a profile image (a .gif, .jpg, or .png,) and enter a short text blurb that will be displayed when users hover over your name in the chat username list.  
-
+Each CyTube account can set a profile photo and short description. On the navigation bar at the top of the page click **Account**, then **Profile**. You can then enter the URL of a profile image (the URL must end in .gif, .jpg, or .png,) and enter a short text blurb that will be displayed when users hover over your name in the chat username list.  
 **Important**: this is publicly visible to anyone, so don't use a private photo or include private information in your description.
 
 #### Changing your Password or Email Address
 
-On the top bar of the website, click **Account**, then **Change Password / Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Be aware that this means you will no longer be able to receive password reset emails.)
+On the top navigation bar of the page, click **Account**, then **Change Password / Email**. You must provide your current password in order to change either of these. You can leave the email address box blank if you wish to remove the email address from your account. (Be aware that this means you will no longer be able to receive password reset emails.)
 
 #### Recovering an Account If You Lost the Password
 
@@ -70,7 +69,7 @@ Each channel page consists of several basic sections: the chat box, the video po
 
 The chat box allows you to communicate with the other users in the channel.  At the top, there is a bar with the number of connected users.  Clicking this will hide the userlist to expand the message area.
 
-The userlist consists of all the names of users in the channel who are logged in.  Right-click on a name to pop up available actions for that user.  If you are not a moderator, you can ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
+The userlist consists of all the names of users in the channel who are logged in.  Right-click on a name to see a pop up available actions for that user.  If you are not a moderator, you can ignore the user or send them a private message.  Moderators can use this menu to kick, ban, and perform other moderating tasks.
 
 At the bottom, there is a chat input bar.  If you are not logged in, it will prompt you to choose a guest name.  After logging in, simply type your message in the input box and press enter to send it.  Certain types of messages will be interpreted as commands, which will be covered below in [Chat Commands](#wiki-chat-commands).
 
@@ -82,13 +81,13 @@ On the left are playlist controls:
   * **Search for a video**: Search for a video title in the channel library or on YouTube.
   * **Add from URL**: Paste a supported media link and add it to the playlist.
   * **Embed a custom frame**: Embed an `<iframe>` or `<object>` tag for media that is not officially supported.
-  * **Manage playlists**: Save and load playlists from your user account.
+  * **Manage playlists**: Save and load playlists from your user account. Playlists are attached to your username, and not to the channel name.
   * **Clear playlist**: Remove all videos from the playlist.
   * **Shuffle playlist**: Randomize the order of the playlist and start playing from the top.
-  * **Lock/Unlock playlist**: Toggle the locked status of the playlist.  Unlocked state is useful for allowing non-moderators to add videos to the playlist.  Exact open / locked permissions can be configured under the channel settings permissions editor.
+  * **Lock/Unlock playlist**: Toggle the locked status of the playlist.  Unlocked state is useful for allowing non-moderators to add videos to the playlist.  Exact open / locked permissions can be configured under the [Channel Settings](#wiki-edit--permissions) permissions editor.
 
 On the right are video controls:
-  * **Reload the video player**: Remove the current video and load it again (useful for dealing with playback issues.)
+  * **Reload the video player**: Remove the current video and load it again. (Useful for dealing with playback issues.)
   * **Retrieve playlist links**: Get a comma-separated list of all the videos in the playlist.
   * **Voteskip**: Vote to skip the currently playing video.  If enough votes are counted, the next item in the playlist will immediately begin playing.
 
@@ -106,7 +105,7 @@ Item actions:
 
 #### Poll area
 
-The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can only vote once, and your vote is cleared when you leave the page.
+The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can vote only once, and your vote is cleared when you leave the page.
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
 
@@ -150,7 +149,7 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
 
 #### Edit / Chat Filters
 
-Chat filters provide a way for certain text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the **Emotes** feature instead.
+Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the **Emotes** feature instead.
 
 **Adding a new filter**
 
