@@ -270,11 +270,11 @@ The `wmode=transparent` parameter on the video player allows elements to be rend
 
 #### Remove the video player
 
-This option will automatically remove the video player every time you load a channel.  Useful if you're using CyTube on a computer or in a location where you don't want the video present.  You can do a 1 time removal of the video by clicking Layout -> Remove Video from the top of the page.
+This option will automatically remove the video player every time you load a channel.  It's useful if you're using CyTube on a computer or in a location where you don't want the video present.  You can do a one-time removal of the video by clicking on **Layout** then **Remove Video** from the navigation bar at the top of the page.
 
 #### Hide playlist buttons by default
 
-Instead of "Play / Queue Next / Make Temporary / Delete" buttons being visible on every playlist item, they will start out hidden.  You can then right click a playlist item to expand the buttons, and right click it again to hide them.
+Instead of **Play** / **Queue Next** / **Make Temporary** / **Delete** buttons being visible on every playlist item, they will start out hidden.  You can then right-click a playlist item to expand the buttons, and right-click it again to hide them.
 
 #### Old style playlist buttons
 
