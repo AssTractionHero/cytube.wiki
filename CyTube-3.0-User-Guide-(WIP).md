@@ -216,9 +216,9 @@ The layout selector changes how the elements on the page are positioned and size
 
 CyTube includes the ability to style channels with CSS.  However, you can use this option to override these changes and use the default CSS.
 
-#### Ignore Channel Javascript
+#### Ignore Channel JavaScript
 
-This is analagous to Ignore Channel CSS.  If enabled, it will not run any custom javascript from the channel.  This is useful for recovering your channel if you make a mistake in your Javascript that makes it impossible to revert.
+This is analagous to Ignore Channel CSS.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
 
 #### Encrypt connection with SSL
 
