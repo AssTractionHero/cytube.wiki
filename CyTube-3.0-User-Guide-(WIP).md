@@ -117,11 +117,11 @@ You must be logged in to your account to manage your channels.
 
 ### Registering a Channel
 
-Go to **Account -> Channels**.  On the right column, enter the desired channel name and click **Register**.  If that channel is not already registered to another account, it will be created and registered to your name.  The website administrator may limit the number of channels that can be registered to one account.
+In the navigation bar at the top of the page click on **Account** then click on **Channels**.  In the right column, enter the desired channel name and click **Register**.  If that channel is not already registered to another account, it will be created and registered to your name.  The website administrator may limit the number of channels that can be registered to one account.
 
 ### Deleting a Channel
 
-Go to **Account -> Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.
+In the navigation bar at the top of the page click on **Account** then click on **Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.
 
 ### Channel Settings
 
@@ -278,7 +278,7 @@ If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each
 
 #### Sort userlist by rank
 
-If enabled, all admins will be sorted to the top of the userlist, followed in order by moderators, regular users, and guests.  Within each rank group, names are sorted in alphabetical order.
+If enabled, all admins will be sorted to the top of the userlist, followed in order by moderators, registered users, and guests.  Within each rank group, names are sorted in alphabetical order.
 
 #### Sort AFKers to bottom
 
@@ -286,11 +286,11 @@ If enabled, users marked as AFK will appear at the bottom of the userlist.
 
 #### Blink page title on new messages
 
-This option controls whether the page title will flash (alternates between chatroom title and `*Chat*`) when certain conditions occur.  If set to 'always', it will flash on every new message.  If set to 'only when I am mentioned or PMed', it will only flash if your name is present in the message, or the message is a PM.  If set to 'never', the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
+This option controls whether the page title will flash (alternate between channel title and `*Chat*`) when certain conditions occur.  If set to **Always** it will flash on every new message.  If set to **Only when I am mentioned or PMed** it will only flash if your name is present in the message, or the message is a PM.  If set to **Never** the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
 
 #### Notification sound on new messages
 
-Same as above, but for playing a notification sound.
+Same as above, but plays a notification sound instead of flashing the page title.
 
 #### Add a send button to chat
 
@@ -312,7 +312,7 @@ Shows a notification in chat whenever a user joins the channel.
 
 #### Show shadowmuted messages
 
-If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, only to moderator rank (rank 2) and above.
+If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator rank (rank 2) and above.
 
 ***
 ## Chat Commands
@@ -321,17 +321,17 @@ If this option is checked, the chat of shadowmuted users is visible, subdued and
 
   * `/me <message>` - Sends a message as an action, for example *calzoneman gets a snack*.
   * `/sp <message>` - Hides a message in a hover-to-expose spoiler box.
-  * `/afk` - Toggles your AFK status.  You will automatically be unmarked as AFK after sending a chat message or voteskipping the video.
+  * `/afk` - Toggles your AFK status.  You will automatically be unmarked as AFK after sending a chat message or voteskipping a video.
 
 ### Moderator commands
   * `/say <message>` - Sends a message in big red text.
   * `/poll <title>,<option1>,<option2>,...` - Opens a new poll (this is from before the New Poll button was added).
   * `/hpoll <title>,<option1>,<option2>,...` - Same as above, but hides poll results.
   * `/mute <user>` - Mutes a user from sending chat messages.
-  * `/smute <user>` - Shadowmutes a user.  They will still receive their own chat messages but nobody else will see them, and they will not appear muted except to moderators.
+  * `/smute <user>` - Shadowmutes a user.  They will still receive their own chat messages but nobody else will see them except for moderators that have "Show shadowmuted messages" enabled, and they will not appear muted except to moderators.
   * `/unmute <user>` - Unmutes a user.  This will unmute both muted and smuted users.
   * `/kick <user> [<reason>]` - Kicks a user, optionally providing a kick reason.
-  * `/kickanons` - Kicks all anonymous users from the channel
+  * `/kickanons` - Kicks all anonymous users from the channel.
   * `/ban <user> [<reason>]` - Bans a user by name, optionally providing a ban reason.
   * `/ipban <user> [<reason>]` - Bans a user and all IP addresses they've used in the past month, optionally providing a ban reason.
   * `/ipban <user> range [<reason>]` - Bans an IP range (/24 block for IPv4 or /64 block for IPv6.)
@@ -362,7 +362,7 @@ See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions
 2. Right-click the video in Google Drive and click **Manage caption tracks**.
 3. Click **Add new captions or transcripts**.
 4. Upload a supported subtitle file.
-   * I have verified that Google Drive will accept .srt and .vtt subtitles. It might accept others as well, but I have not tested them.
+   * It has been verified that Google Drive will accept .srt and .vtt subtitles. It might accept others as well, but they have not been tested.
 
 Once you have uploaded your subtitles, they should be available the next time the video is refreshed by CyTube (either restart it or delete the playlist item and add it again.) In the video frame you should see a speech bubble icon in the controls, which will pop up a menu of available subtitle tracks.
 
@@ -374,7 +374,7 @@ Once you have uploaded your subtitles, they should be available the next time th
 ***
 ## Help / Support
 
-If you need help, feel free to join [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
+If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
 
 Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
 ***
