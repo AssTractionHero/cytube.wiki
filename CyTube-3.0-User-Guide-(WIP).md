@@ -177,7 +177,7 @@ See the MDN page for [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaS
 
 #### Managing existing filters
 
-Filters will be applied in the order they are listed.  You can click and drag individual filters to rearrange them.  The "Active" checkbox allows you to easily enable / disable individual filters.  Under the **Control** column, the left button with a list icon opens an editor to change the regular expression, flags, and replacement for a filter.  The red button with a trashcan icon will delete the filter.
+Filters will be applied in the order they are listed.  You can click and drag individual filters to rearrange them.  The **Active** checkbox allows you to easily enable / disable individual filters.  Under the **Control** column, the left button with a list icon opens an editor to change the regular expression, flags, and replacement for a filter.  The red button with a trashcan icon will delete the filter.
 
 The **Filter Links** checkbox controls whether this filter will be applied to links in chat.  By default, this is off, to prevent filters from breaking links pasted in chat by changing them.
 
