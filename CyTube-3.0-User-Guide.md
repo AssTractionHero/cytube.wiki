@@ -194,7 +194,7 @@ In the navigation bar at the top of the page click on **Account** then click on 
 # Channel Settings
 From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows various aspects of your channel to be managed, explained below:
 
-### General Settings
+## General Settings
   * **Convert URLs in chat to links**: If enabled, URLs entered into chat (e.g. http://google.com) will be converted to clickable hyperlinks.
   * **Allow voteskip**: If enabled, users may click the voteskip button to indicate a preference to skip the currently playing video.
   * **Voteskip ratio**: The proportion of votes from non-AFK users required to skip the current video.  The number of votes required is calculated as `ceil(voteskip ratio * number of non-AFK users)`.
@@ -226,7 +226,7 @@ The session cookie is set whenever a user first joins a channel, and is reset
 whenever the user's IP address changes.  Different browsers will have unique
 session cookies.
 
-### Admin Settings
+## Admin Settings
   * **Page title**: The title displayed on the browser window / tab.
   * **Password**: An optional password required for non-moderators to enter the room.  Leave blank to disable.
   * **External CSS**: URL to an external stylesheet to apply to the page.
