@@ -209,8 +209,30 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
   * **Throttle chat**: Enables a flood filter that will limit how quickly a user can send chat messages.
   * **# of messages allowed before throttling**: When **Throttle chat** is active, this controls the number of messages a user can send with no time delay before the flood filter engages.
   * **# of messages allowed per second**: After the threshold of the flood filter is exceeded, only this number of messages from a certain user are allowed per second.  Additional messages are ignored.
-  * **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Setting it to `00:00` disables this restriction.
-  * **Delay before new accounts can post links in chat**: This creates a delay before a new account can post URLs in chat. Setting it to `00:00` disables this restriction.
+
+### Restricting New Accounts from Chat
+With the rising availability and popularity of VPNs and proxies, dedicated
+trolls may often come back again and again with a new proxy after being IP
+banned and continue spamming.  In order to combat this, a new feature has been
+added to make it more difficult to rejoin quickly and continue spamming.
+
+Channel moderators now have the ability to configure 2 different settings:
+  * How long an account must be active before the user can send any chat message:
+* **Delay before new accounts can chat**: This creates a delay before a new account can post messages in chat. Setting it to `00:00` disables this restriction.
+  * How long an account must be active before the user can send a chat message
+    containing a link:
+* **Delay before new accounts can post links in chat**: This creates a delay before a new account can post URLs in chat. Setting it to `00:00` disables this restriction.
+This limit applies to both chat messages sent to the channel as well as private
+messages. By default, accounts must be at least 10 minutes old to chat, and 1 hour old to send links
+in chat. The age of an account is determined as follows:
+
+  * If the user is logged in as a registered account, the registration time of
+    the account is used.
+  * Otherwise, the timestamp of the session cookie is used.
+
+The session cookie is set whenever a user first joins a channel, and is reset
+whenever the user's IP address changes.  Different browsers will have different
+session cookies. 
 
 ### Admin Settings
   * **Page title**: The title displayed on the browser window / tab.
