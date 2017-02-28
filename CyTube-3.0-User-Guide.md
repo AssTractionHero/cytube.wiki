@@ -1,10 +1,7 @@
 # CyTube 3.0 User Guide
 
-This user guide is a work in progress rewrite of the old user guide.  If you notice something is missing, it probably hasn't been ported over from [here](https://github.com/calzoneman/sync/wiki/CyTube-3.0-User-Guide) yet.
-
-## Before you proceed...
-
-Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) first to check if your question is answered there.
+### Before you proceed...
+Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) or the[Quick Reference](index.md) first to check if your question is answered there.
 
 ***
 # Table of Contents
@@ -55,7 +52,6 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
     * Built-in emote support
     * Private messaging
 
-***
 # Registering a New Account
 To register an account, click the **Account** dropdown on the navigation bar at the top of the page, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
 * It must be 1-20 characters long.
@@ -73,7 +69,6 @@ On the navigation bar at the top of the page click **Account**, then **Change Pa
 ### Recovering an Account If You Lost the Password
 From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
 
-***
 # User Settings
 At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
 
@@ -143,7 +138,7 @@ Shows a notification in chat whenever a user joins the channel.
 
 ### Show shadowmuted messages
 If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator rank (rank 2) and above.
-***
+
 # Channel UI
 Each channel page consists of several basic sections: the chat box, the video port, the playlist controls, the playlist, and the poll area.
 
@@ -187,7 +182,6 @@ The poll area allows moderators to conduct polls.  When a moderator opens a poll
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
 
-***
 # Channel Management
 You must be logged in to your account to manage your channels.
 
@@ -196,7 +190,7 @@ In the navigation bar at the top of the page click on **Account** then click on 
 
 ### Deleting a Channel
 In the navigation bar at the top of the page click on **Account** then click on **Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.  
-***
+
 # Channel Settings
 From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows various aspects of your channel to be managed, explained below:
 
@@ -296,7 +290,6 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 ### Log
 The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
 
-***
 # Chat Commands
 ### Standard Commands
   * `/me <message>` - Sends a message as an action, for example *calzoneman gets a snack*.
@@ -330,11 +323,9 @@ By default, channels come with a few default chat filters that can be used for f
   * `` `message` `` - `message` (monospace, code text)
   * `~~message~~` - ~~message~~
 
-***
 #  Supported Media Providers
 See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported) for a list of supported media providers.
 
-***
 # Adding Subtitles to Google Drive Videos
 1. Upload your video to Google Drive.
 2. Right-click the video in Google Drive and click **Manage caption tracks**.
@@ -348,12 +339,10 @@ Once you have uploaded your subtitles, they should be available the next time th
 * Google Drive converts the subtitles you upload into a custom format which loses some information from the original captions. For example, annotations for who is speaking are not preserved.
 * As far as I know, Google Drive is not able to automatically detect when subtitle tracks are embedded within the video file. You must upload the subtitles separately (there are plenty of tools to extract captions / subtitles from .mkv and .mp4 files.)
 
-***
 # Userscript for Google Drive Media Playback
 An additional userscript must be installed in a browser host extension / add-on in order to view media on CyTube that's hosted on Google Drive. A detailed installation guide can be found here: [CyTube Google Drive Userscript Installation Guide](https://github.com/calzoneman/sync/wiki/Google Drive Userscript Installation Guide)
-***
+
 # Help / Support
 If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
 
 Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
-***
