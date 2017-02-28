@@ -13,27 +13,28 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
       2.1. [Account Profile](#wiki-account-profile)  
       2.2. [Changing your Password or Email Address](#wiki-changing-your-password-or-email-address)  
       2.3. [Recovering an Account If You Lost The Password](#wiki-recovering-an-account-if-you-lost-the-password)  
-3. [Channel UI](#wiki-channel-ui)  
-     3.1. [Chat Box](#wiki-chat-box)  
-     3.2. [Playlist Controls](#wiki-playlist-controls)  
-     3.3. [Playlist](#wiki-playlist)  
-     3.4. [Poll Area](#wiki-poll-area)  
-4. [Channel Management](#wiki-channel-management)  
-     4.1. [Registering a Channel](#wiki-registering-a-channel)  
-     4.2. [Deleting a Channel](#wiki-deleting-a-channel)  
-     4.3. [Channel Settings](#wiki-channel-settings)  
-5. [User Settings](#wiki-user-settings)  
-     5.1. [General](#wiki-general)  
-     5.2. [Playback](#wiki-playback)  
-     5.3. [Chat](#wiki-chat)  
-     5.4. [Moderator](#wiki-moderator)  
+3. [User Settings](#wiki-user-settings)  
+     3.1. [General](#wiki-general)  
+     3.2. [Playback](#wiki-playback)  
+     3.3. [Chat](#wiki-chat)  
+     3.4. [Moderator](#wiki-moderator)
+4. [Channel UI](#wiki-channel-ui)  
+     4.1. [Chat Box](#wiki-chat-box)  
+     4.2. [Playlist Controls](#wiki-playlist-controls)  
+     4.3. [Playlist](#wiki-playlist)  
+     4.4. [Poll Area](#wiki-poll-area)  
+5. [Channel Management](#wiki-channel-management)  
+     5.1. [Registering a Channel](#wiki-registering-a-channel)  
+     5.2. [Deleting a Channel](#wiki-deleting-a-channel)  
+     5.3. [Channel Settings](#wiki-channel-settings)  
 6. [Chat Commands](#wiki-chat-commands)  
      6.1. [Standard Commands](#wiki-standard-commands)  
      6.2. [Moderator Commands](#wiki-moderator-commands)  
      6.3. [Default Formatting](#wiki-default-formatting)  
 7. [Supported Media Providers](#wiki-supported-media-providers)
 8. [Adding Subtitles to Google Drive Videos](#wiki-adding-subtitles-to-google-drive-videos)
-9. [Help / Support](#wiki-help--support)
+9. [Userscript for Google Drive Media Playback](#wiki-userscript-for-google-drive-media-playback)
+10. [Help / Support](#wiki-help--support)
 
 ***
 ## What's new
@@ -74,6 +75,76 @@ On the navigation bar at the top of the page click **Account**, then **Change Pa
 ### Recovering an Account If You Lost the Password
 From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
 
+## User Settings
+At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
+
+## General
+### Theme
+The theme selector allows you to choose a different colorscheme for the site.  By default there are 4 themes.  **Slate** and **Cyborg** are both dark themes, **Light** is a flat, light colored scheme, and **Bootstrap** is the same colors as **Light** but with added gradients.
+
+### Layout
+The layout selector changes how the elements on the page are positioned and sized.  **Compact** and **Fluid** have chat on the left, video on the right, and polls and the playlist below.  **Synchtube** and **Synchtube + Fluid** are the same as **Compact** and **Fluid** except reversed -- chat is on the right with video on the left.  **Fluid** and **Synchtube + Fluid** will expand the chat and video to fill the width of your screen, whereas **Compact** has a static size.  **HD** places video on top, then the playlist and chat side by side, then polls below chat.
+
+### Ignore Channel CSS
+CyTube includes the ability to style channels with CSS, you can use this option to override these changes and use the default CSS.
+
+### Ignore Channel JavaScript
+This is analagous to **Ignore Channel CSS**.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
+
+## Playback
+### Synchronize video playback
+This checkbox controls whether or not your video will be synchronized with the server.
+
+### Synch threshold
+This is the number of seconds representing how close your video will be synchronized with the server.  For example, with the default value (2), your video will be forced to re-sync only if it is at least 2 seconds ahead or behind the server.  Smaller values indicate more accurate synchronization, but may cause interruptions in the video due to inadequate buffering.  If you're having trouble with a slow connection, you may want to increase this setting to 5 or 10 seconds.
+
+### Set wmode=transparent
+The `wmode=transparent` parameter on the video player allows elements to be rendered over the video like normal.  However, on some implementations of Flash (e.g. Linux,) this is extremely laggy, so I added this option to force an opaque `wmode`.
+
+### Remove the video player
+This option will automatically remove the video player every time you load a channel.  It's useful if you're using CyTube on a computer or in a location where you don't want the video present.  You can do a one-time removal of the video by clicking on **Layout** then **Remove Video** from the navigation bar at the top of the page.
+
+### Hide playlist buttons by default
+Instead of **Play** / **Queue Next** / **Make Temporary** / **Delete** buttons being visible on every playlist item, they will start out hidden.  You can then right-click a playlist item to expand the buttons, and right-click it again to hide them.
+
+### Old style playlist buttons
+This is a legacy feature for people who prefer the icon-style playlist buttons from CyTube 1.0.
+
+### Quality Preference
+This dropdown allows you to select the quality parameter passed to the player when it loads a video.
+
+## Chat
+### Show timestamps in chat
+If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each chat message with the time it was sent.
+
+### Sort userlist by rank
+If enabled, all admins will be sorted to the top of the userlist, followed in order by moderators, registered users, and guests.  Within each rank group, names are sorted in alphabetical order.
+
+### Sort AFKers to bottom
+If enabled, users marked as AFK will appear at the bottom of the userlist.
+
+### Blink page title on new messages
+This option controls whether the page title will flash (alternate between channel title and `*Chat*`) when certain conditions occur.  If set to **Always** it will flash on every new message.  If set to **Only when I am mentioned or PMed** it will only flash if your name is present in the message, or the message is a PM.  If set to **Never** the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
+
+### Notification sound on new messages
+Same as above, but plays a notification sound instead of flashing the page title.
+
+### Add a send button to chat
+This adds an extra button below the chat box you can click to send a message.  This is for devices with soft keyboards that don't have an enter key (because apparently those exist?)
+
+### Tab Completion method
+This selects how tab completion behaves when used to autocomplete a string in chat with the `Tab` key, such as a username or emote tag. You can set it to cycle through all matches, or use the longest unique match that is found. 
+
+## Moderator
+### Show name color
+Colors your username when you send a chat message, based on your rank.  
+
+### Show join messages
+Shows a notification in chat whenever a user joins the channel.  
+
+### Show shadowmuted messages
+If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator rank (rank 2) and above.
+***
 ## Channel UI
 Each channel page consists of several basic sections: the chat box, the video port, the playlist controls, the playlist, and the poll area.
 
@@ -205,75 +276,7 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
 
 ***
-## User Settings
-At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
 
-## General
-### Theme
-The theme selector allows you to choose a different colorscheme for the site.  By default there are 4 themes.  **Slate** and **Cyborg** are both dark themes, **Light** is a flat, light colored scheme, and **Bootstrap** is the same colors as **Light** but with added gradients.
-
-### Layout
-The layout selector changes how the elements on the page are positioned and sized.  **Compact** and **Fluid** have chat on the left, video on the right, and polls and the playlist below.  **Synchtube** and **Synchtube + Fluid** are the same as **Compact** and **Fluid** except reversed -- chat is on the right with video on the left.  **Fluid** and **Synchtube + Fluid** will expand the chat and video to fill the width of your screen, whereas **Compact** has a static size.  **HD** places video on top, then the playlist and chat side by side, then polls below chat.
-
-### Ignore Channel CSS
-CyTube includes the ability to style channels with CSS, you can use this option to override these changes and use the default CSS.
-
-### Ignore Channel JavaScript
-This is analagous to **Ignore Channel CSS**.  If enabled, it will not run any custom JavaScript from the channel.  This is useful for recovering your channel if you make a mistake in your JavaScript that makes it impossible to revert.
-
-## Playback
-### Synchronize video playback
-This checkbox controls whether or not your video will be synchronized with the server.
-
-### Synch threshold
-This is the number of seconds representing how close your video will be synchronized with the server.  For example, with the default value (2), your video will be forced to re-sync only if it is at least 2 seconds ahead or behind the server.  Smaller values indicate more accurate synchronization, but may cause interruptions in the video due to inadequate buffering.  If you're having trouble with a slow connection, you may want to increase this setting to 5 or 10 seconds.
-
-### Set wmode=transparent
-The `wmode=transparent` parameter on the video player allows elements to be rendered over the video like normal.  However, on some implementations of Flash (e.g. Linux,) this is extremely laggy, so I added this option to force an opaque `wmode`.
-
-### Remove the video player
-This option will automatically remove the video player every time you load a channel.  It's useful if you're using CyTube on a computer or in a location where you don't want the video present.  You can do a one-time removal of the video by clicking on **Layout** then **Remove Video** from the navigation bar at the top of the page.
-
-### Hide playlist buttons by default
-Instead of **Play** / **Queue Next** / **Make Temporary** / **Delete** buttons being visible on every playlist item, they will start out hidden.  You can then right-click a playlist item to expand the buttons, and right-click it again to hide them.
-
-### Old style playlist buttons
-This is a legacy feature for people who prefer the icon-style playlist buttons from CyTube 1.0.
-
-### Quality Preference
-This dropdown allows you to select the quality parameter passed to the player when it loads a video.
-
-## Chat
-### Show timestamps in chat
-If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each chat message with the time it was sent.
-
-### Sort userlist by rank
-If enabled, all admins will be sorted to the top of the userlist, followed in order by moderators, registered users, and guests.  Within each rank group, names are sorted in alphabetical order.
-
-### Sort AFKers to bottom
-If enabled, users marked as AFK will appear at the bottom of the userlist.
-
-### Blink page title on new messages
-This option controls whether the page title will flash (alternate between channel title and `*Chat*`) when certain conditions occur.  If set to **Always** it will flash on every new message.  If set to **Only when I am mentioned or PMed** it will only flash if your name is present in the message, or the message is a PM.  If set to **Never** the page title will not be flashed for any message.  Please note this applies only when CyTube is not the active window.
-
-### Notification sound on new messages
-Same as above, but plays a notification sound instead of flashing the page title.
-
-### Add a send button to chat
-This adds an extra button below the chat box you can click to send a message.  This is for devices with soft keyboards that don't have an enter key (because apparently those exist?)
-
-### Tab Completion method
-This selects how tab completion behaves when used to autocomplete a string in chat with the `Tab` key, such as a username or emote tag. You can set it to cycle through all matches, or use the longest unique match that is found. 
-
-## Moderator
-### Show name color
-Colors your username when you send a chat message, based on your rank.  
-
-### Show join messages
-Shows a notification in chat whenever a user joins the channel.  
-
-### Show shadowmuted messages
-If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator rank (rank 2) and above.
 ***
 ## Chat Commands
 ### Standard Commands
@@ -327,6 +330,10 @@ Once you have uploaded your subtitles, they should be available the next time th
 * As far as I know, Google Drive is not able to automatically detect when subtitle tracks are embedded within the video file. You must upload the subtitles separately (there are plenty of tools to extract captions / subtitles from .mkv and .mp4 files.)
 
 ***
+
+## Userscript for Google Drive Media Playback
+
+
 ## Help / Support
 If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
 
