@@ -75,6 +75,7 @@ On the navigation bar at the top of the page click **Account**, then **Change Pa
 ### Recovering an Account If You Lost the Password
 From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
 
+***
 ## User Settings
 At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
 
@@ -187,6 +188,8 @@ Item actions:
 The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can vote only once, and your vote is cleared when you leave the page.
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
+
+***
 ## Channel Management
 You must be logged in to your account to manage your channels.
 
@@ -274,8 +277,6 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 
 ### Log
 The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
-
-***
 
 ***
 ## Chat Commands
