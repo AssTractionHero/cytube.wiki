@@ -37,7 +37,7 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
 10. [Help / Support](#wiki-help--support)
 
 ***
-## What's new
+# What's new
   * UI Changes
     * Updated bootstrap to v3.0
     * Redesigned playlist controls
@@ -56,10 +56,8 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
     * Private messaging
 
 ***
-## Registering a New Account
-
+# Registering a New Account
 To register an account, click the **Account** dropdown on the navigation bar at the top of the page, then click **Register**. This option will appear only if you are not already logged in. When choosing a username, make sure it meets the following requirements:
-
 * It must be 1-20 characters long.
 * It may contain only the letters 'A' through 'Z' (upper or lowercase), the digits '0' through '9', hyphens '-', and underscores '_'.
 
@@ -76,7 +74,7 @@ On the navigation bar at the top of the page click **Account**, then **Change Pa
 From the login page, click **Forgot password?** You will be prompted to enter your username and email address. The email address must match the one associated with your account. If you have not linked an email address to your account, you cannot reset your password automatically and will need to contact an administrator for help. Otherwise, you will receive an email with a link to reset your password.
 
 ***
-## User Settings
+# User Settings
 At the top of the page, you should see a button labeled **Options**.  This will open a dialog that allows you to configure various personal settings.  These are divided into 4 categories.
 
 ## General
@@ -114,7 +112,7 @@ This is a legacy feature for people who prefer the icon-style playlist buttons f
 ### Quality Preference
 This dropdown allows you to select the quality parameter passed to the player when it loads a video.
 
-## Chat
+# Chat
 ### Show timestamps in chat
 If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each chat message with the time it was sent.
 
@@ -146,7 +144,7 @@ Shows a notification in chat whenever a user joins the channel.
 ### Show shadowmuted messages
 If this option is checked, the chat of shadowmuted users is visible, subdued and with a strikethrough, to moderator rank (rank 2) and above.
 ***
-## Channel UI
+# Channel UI
 Each channel page consists of several basic sections: the chat box, the video port, the playlist controls, the playlist, and the poll area.
 
 ### Chat box
@@ -190,7 +188,7 @@ The poll area allows moderators to conduct polls.  When a moderator opens a poll
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
 
 ***
-## Channel Management
+# Channel Management
 You must be logged in to your account to manage your channels.
 
 ### Registering a Channel
@@ -198,8 +196,8 @@ In the navigation bar at the top of the page click on **Account** then click on 
 
 ### Deleting a Channel
 In the navigation bar at the top of the page click on **Account** then click on **Channels**.  The left column lists all channels registered to your name.  Click the **Delete** button to unregister a channel.  This will permanently clear all database information (ranks, library, bans,) and state information (playlist, configuration, MOTD, filters, etc.,) and is **non-reversible**.  You will be asked to confirm your deletion.  
-
-### Channel Settings
+***
+# Channel Settings
 From your channel page (/r/channelname), users with moderator or higher rank will see a **Channel Settings** button on the top navigation bar.  This opens a dialog box which allows various aspects of your channel to be managed, explained below:
 
 ### General Settings
@@ -279,7 +277,7 @@ The ban list shows a table of ban entries for the channel.  Each entry consists 
 The log allows you to see chat history as well as moderation actions, playlist changes, and other data about your channel.  Above the log text, there is a multiple select box that you can use to display only certain kinds of log data (e.g. chat, joins/quits, playlist actions, moderation actions, etc.)
 
 ***
-## Chat Commands
+# Chat Commands
 ### Standard Commands
   * `/me <message>` - Sends a message as an action, for example *calzoneman gets a snack*.
   * `/sp <message>` - Hides a message in a hover-to-expose spoiler box.
@@ -313,11 +311,11 @@ By default, channels come with a few default chat filters that can be used for f
   * `~~message~~` - ~~message~~
 
 ***
-##  Supported Media Providers
+#  Supported Media Providers
 See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported) for a list of supported media providers.
 
 ***
-## Adding Subtitles to Google Drive Videos
+# Adding Subtitles to Google Drive Videos
 1. Upload your video to Google Drive.
 2. Right-click the video in Google Drive and click **Manage caption tracks**.
 3. Click **Add new captions or transcripts**.
@@ -331,11 +329,10 @@ Once you have uploaded your subtitles, they should be available the next time th
 * As far as I know, Google Drive is not able to automatically detect when subtitle tracks are embedded within the video file. You must upload the subtitles separately (there are plenty of tools to extract captions / subtitles from .mkv and .mp4 files.)
 
 ***
-
-## Userscript for Google Drive Media Playback
-
-
-## Help / Support
+# Userscript for Google Drive Media Playback
+An additional userscript must be installed in a browser host extension / add-on in order to view media on CyTube that's hosted on Google Drive. A detailed installation guide can be found here: [CyTube Google Drive Userscript Installation Guide](https://github.com/calzoneman/sync/wiki/CyTube Google Drive Userscript Installation Guide)
+***
+# Help / Support
 If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
 
 Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
