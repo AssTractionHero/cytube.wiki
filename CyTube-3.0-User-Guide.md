@@ -1,7 +1,7 @@
 # CyTube 3.0 User Guide
 
 ### Before you proceed...
-Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) or the[Quick Reference](index.md) first to check if your question is answered there.
+Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) or the [Quick Reference](index.md) first to check if your question is answered there.
 
 ***
 # Table of Contents
