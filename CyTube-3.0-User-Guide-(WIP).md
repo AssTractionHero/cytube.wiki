@@ -112,7 +112,7 @@ This is a legacy feature for people who prefer the icon-style playlist buttons f
 ### Quality Preference
 This dropdown allows you to select the quality parameter passed to the player when it loads a video.
 
-# Chat
+## Chat
 ### Show timestamps in chat
 If enabled, prepends a timestamp of the form [HH:MM:SS] to the beginning of each chat message with the time it was sent.
 
@@ -330,7 +330,7 @@ Once you have uploaded your subtitles, they should be available the next time th
 
 ***
 # Userscript for Google Drive Media Playback
-An additional userscript must be installed in a browser host extension / add-on in order to view media on CyTube that's hosted on Google Drive. A detailed installation guide can be found here: [CyTube Google Drive Userscript Installation Guide](https://github.com/calzoneman/sync/wiki/CyTube Google Drive Userscript Installation Guide)
+An additional userscript must be installed in a browser host extension / add-on in order to view media on CyTube that's hosted on Google Drive. A detailed installation guide can be found here: [CyTube Google Drive Userscript Installation Guide](https://github.com/calzoneman/sync/wiki/Google Drive Userscript Installation Guide)
 ***
 # Help / Support
 If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
