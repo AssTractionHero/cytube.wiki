@@ -220,7 +220,7 @@ From your channel page (/r/channelname), users with moderator or higher rank wil
   * **List channel publicly**: When enabled, displays the channel name on the index page.  Only active channels (channels with at least 1 user) will be displayed.
 
 ### Edit / Chat Filters
-Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **DO NOT USE CHAT FILTERS FOR IMAGE EMOTES.**  Use the [Emotes](#wiki-edit--emotes-new-in-cytube-30) feature instead.
+Chat filters provide a way for specific text to be recognized and changed in chat messages.  For example, it could be used to transform profanity to strings of asterisks.  **Please do not use chat filters for image emotes.**  CyTube has an [Emotes](#wiki-edit--emotes-new-in-cytube-30) feature which is better-suited for adding emoticons. Adding them as chat filters is more difficult to manage and uses more server resources.  
 
 ### Adding a new filter
   * **Filter name**: A name to identify the filter.  For informational purposes only, but must be unique.
