@@ -2,7 +2,7 @@
 ***
 # Table of Contents
   1. [Purpose](#wiki-purpose)  
-  2. [CyTube 3.0 User Guide](#wiki-cytube-3.0-user-guide)
+  2. [CyTube 3.0 User Guide](#wiki-cytube-3_0-user-guide)
   3. [Google Drive Userscript for CyTube](#wiki-cytube-google-drive-userscript-installation-guide)  
   4. [FAQ](#wiki-faq)
 
