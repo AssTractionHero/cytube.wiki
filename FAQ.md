@@ -68,13 +68,13 @@ with common problems and questions.
 
 **Misc**
 
-  - H.264 encoded MP4 and FLV, VP8/VP9 encoded WebM, and Ogg/Theora videos can
+  - H.264 encoded .mp4 and .flv, VP8 / VP9 encoded WebM, and Ogg / Theora videos can
     be added as a direct link to the video file.†
     * If you are trying to share a video that's on your computer, you will first
       need to upload it to a suitable host.  Unless you are running your own
       webserver (most public file hosting sites will not work), you are better
       off using one of the other video providers listed above.
-  - MP3 and Ogg/Vorbis audio files can be added as a direct link to the audio
+  - .mp3 and Ogg / Vorbis audio files can be added as a direct link to the audio
     file.†
   - `<iframe>` embeds from other websites can be embedded, however **these
     cannot be synchronized**.
@@ -85,26 +85,26 @@ codecs that are accepted by CyTube; if you are using an old version of ffmpeg
 then some of these supported codecs may result in errors (e.g. VP9 is not
 readable by the version of libav-tools in Debian wheezy stable).
 
-## For direct links, why can't I add MKV, AVI, or some other video format? ##
+## For direct links, why can't I add MKV, AVI, or some other video format?  
 
 While the server backend could potentially support a large number of formats for
 raw video files, CyTube is limited by the kinds of videos that can be played on
 modern browsers.  Without requiring special plugins, most HTML5 compliant
-browsers can only play MP4/H.264, WebM/VP8, WebM/VP9, and Ogg/Theora videos.
+browsers can only play .mp4 / H.264, WebM / VP8, WebM / VP9, and Ogg / Theora videos.
 See
 [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats#AutoCompatibilityTable)
 for a table of browser support.
 
-For best results, use MP4/H.264 videos as these are supported by most browsers
+For best results, use .mp4 / H.264 videos as these are supported by most browsers
 and can also be played by the fallback flash player.
 
-## Why can't I add a direct link from Putlocker? ##
+## Why can't I add a direct link from Putlocker?
 
 Some websites, such as Putlocker, restrict access to the video link to your
 specific IP address.  These links cannot be added to CyTube, since CyTube is not
 able to access them.
 
-## How do I pause or seek the video? ##
+## How do I pause or seek the video?
 
 CyTube controls the video playback with a timer on the server in order to
 provide smooth playback and prevent accidental clicks by channel moderators
@@ -113,21 +113,21 @@ the video, you can right click your name in the userlist and click "Give
 Leader".  While you are leader, you will be able to pause/unpause and seek the
 video.  When you're done, right click your name again and click "Take Leader".
 
-## Why does every video come up as "youtube.com/devicesupport"? ##
+## Why does every video come up as "youtube.com/devicesupport"?
 
 You may see this message if you are running an outdated version of CyTube, or
 have not updated your configuration since the YouTube API switch.  YouTube
 deprecated version 2 of their API in April 2015.  CyTube needs to be updated and
 configured to use version 3 of the API.
 
-## Can you add a new media provider? ##
+## Can you add a new media provider?
 
 Probably not.  Most media providers that are requested do not have a
 synchronization API, hence they cannot be synchronized on CyTube.  However, if a
 provider does meet the requirements and has sufficient demand, I will consider
 adding it.
 
-## How can I set a background image/customize my channel? ##
+## How can I set a background image/customize my channel?
 
 CyTube channels are customizable with CSS.  Click on Channel Settings, then
 click the Edit drop down and click CSS.  Mozilla has an introductory tutorial
@@ -144,13 +144,13 @@ body {
 
 (replace `link-to-image` with the full URL of the background image)
 
-## Why does the video show "Video format or MIME type not supported"? ##
+## Why does the video show "Video format or MIME type not supported"?
 
 This error message means the video codec being embedded is not able to be played
 by your browser.  For best codec support, try loading the website with Firefox
 or Chrome.
 
-## Why don't chat and the video load when I join a channel? ##
+## Why don't chat and the video load when I join a channel?  
 
 If you don't see a green box in chat with the text "Connected", then your
 websocket connection could not be established.  This is often caused by
@@ -162,7 +162,7 @@ it works, then the antivirus or firewall is the problem.  You should check the
 manual or customer support for that specific software to figure out how to
 allow websocket connections without completely disabling the software.
 
-## How do I enable subtitles on Google Drive videos? ##
+## How do I enable subtitles on Google Drive videos?
 
 As of July 28th, 2015, it is now possible to use Google Drive subtitles on
 CyTube.  Please see
