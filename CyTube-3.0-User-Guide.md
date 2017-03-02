@@ -44,6 +44,7 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
     * Added Slate and Cyborg themes
     * Moved guest login form to the chat box
     * Added alias list to user profile box (for moderators)
+    * Added buttons to increase / decrease the size of the video frame
   * Webserver changes
     * Changed login system
       * Allows you to be logged in from more than one device
