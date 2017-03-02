@@ -13,11 +13,17 @@ The purpose of this wiki is mainly to be used as a sandbox for wiki pages that m
 ***
 
 # CyTube 3.0 User Guide
-This is a more comprehensive guide to the features of CyTube 3.0.  
+This is a more comprehensive guide to the features of CyTube 3.0.
+
+[CyTube 3.0 User Guide](https://github.com/AssTractionHero/cytube/wiki/CyTube-3.0-User-Guide)
 
 # CyTube Google Drive Userscript Installation Guide
-This an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.
+This an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.  
+
+[CyTube Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/wiki/Google Drive Userscript Installation Guide)
 
 # FAQ
 
 This page lists the most commonly asked questions in relation to the functions of CyTube 3.0.
+
+[FAQ](https://github.com/AssTractionHero/cytube/wiki/FAQ)
