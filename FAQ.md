@@ -1,10 +1,10 @@
 Frequently Asked Questions
 ==========================
 
-## Table of Contents ##
+## Table of Contents
 
   - [Which media providers are supported?](#which-media-providers-are-supported)
-  - [For direct links, why can't I add MKV, AVI, or some other video
+  - [For direct links, why can't I add .mkv, .avi, or some other video
     format?](#for-direct-links-why-cant-i-add-mkv-avi-or-some-other-video-format)
   - [Why can't I add a direct link from
     Putlocker?](#why-cant-i-add-a-direct-link-from-putlocker)
@@ -21,7 +21,7 @@ Frequently Asked Questions
   - [How do I enable subtitles on Google Drive
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
 
-### Don't see your question here? ###
+### Don't see your question here?
 
 Community support for CyTube is provided on
 [6IRC](http://webchat.6irc.net/?channels=cytube).  Please be patient; users in
@@ -34,7 +34,7 @@ You can also get support for CyTube via email.  CyTube is developed by
 [nuclearace](mailto:nuclearace@cytu.be) is also an administrator, and can help
 with common problems and questions.
 
-## Which media providers are supported? ##
+## Which media providers are supported?
 
 **Video Providers**
 
@@ -51,6 +51,7 @@ with common problems and questions.
     * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
+    * You can find detailed installation instructions [here](https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0) for a userscript that gives the necessary functionality to play Google Drive media.
 
 **Audio Providers**
 
