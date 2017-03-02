@@ -4,7 +4,7 @@
   1. [Purpose](#wiki-purpose)  
   2. [CyTube 3.0 User Guide](#wiki-cytube-3 0-user-guide)
   3. [Google Drive Userscript for CyTube](#wiki-cytube-google-drive-userscript-installation-guide)  
-  4. [Frequently Asked Questions](#wiki-frequently-asked-questions)
+  4. [FAQ](#wiki-faq)
 
 ***
 # Purpose
@@ -18,6 +18,6 @@ This is a more comprehensive guide to the features of CyTube 3.0.
 # CyTube Google Drive Userscript Installation Guide
 This an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.
 
-# Frequently Asked Questions
+# FAQ
 
 This page lists the most commonly asked questions in relation to the functions of CyTube 3.0.
