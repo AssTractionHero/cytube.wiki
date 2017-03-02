@@ -20,7 +20,7 @@ This is a more comprehensive guide to the features of CyTube 3.0.
 # CyTube Google Drive Userscript Installation Guide
 This an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.  
 
-[CyTube Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/wiki/Google Drive Userscript Installation Guide)
+[CyTube Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide)
 
 # FAQ
 
