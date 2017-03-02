@@ -185,7 +185,7 @@ The buttons next to each option will display the number of votes for that option
 
 ### Viewport Scaling
 
-In early 2017, a feature was added to change the scaling of the viewport on a channel page. These buttons, **+** and **-**, control the size of the viewport in relation to the chat pane. The **+** button increases the size of the viewport, **-** decreases the size.
+In early 2017, a feature was added to change the scaling of the video frame on a channel page. These buttons, **+** and **-**, located over the right side of the top of the video frame, control the size of it in relation to the chat pane. The **+** button increases the size of the video frame, **-** decreases the size.
 
 # Channel Management
 You must be logged in to your account to manage your channels.
