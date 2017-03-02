@@ -19,7 +19,7 @@ Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequ
      4.1. [Chat Box](#wiki-chat-box)  
      4.2. [Playlist Controls](#wiki-playlist-controls)  
      4.3. [Playlist](#wiki-playlist)  
-     4.4. [Poll Area](#wiki-poll-area)
+     4.4. [Poll Area](#wiki-poll-area)  
      4.5. [Viewport Scaling] (#wiki-viewport-scaling)  
 5. [Channel Management](#wiki-channel-management)  
      5.1. [Registering a Channel](#wiki-registering-a-channel)  
@@ -181,7 +181,7 @@ Item actions:
 ### Poll area
 The poll area allows moderators to conduct polls.  When a moderator opens a poll, a poll box will be added to the poll area.  Each option in the poll has a button next to it for users to select that option.  Each IP address can vote only once, and your vote is cleared when you leave the page.
 
-The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.
+The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.  
 
 ### Viewport Scaling
 
