@@ -1,5 +1,3 @@
-# CyTube 3.0 User Guide
-
 ### Before you proceed...
 Please consider scanning the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions) or the [Quick Reference](https://github.com/AssTractionHero/cytube/blob/3.0/docs/index.md) first to check if your question is answered there.
 
