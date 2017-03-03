@@ -85,12 +85,12 @@ codecs that are accepted by CyTube; if you are using an old version of ffmpeg
 then some of these supported codecs may result in errors (e.g. VP9 is not
 readable by the version of libav-tools in Debian wheezy stable).
 
-## For direct links, why can't I add MKV, AVI, or some other video format?  
+## For direct links, why can't I add .mkv, .avi, or some other video format?  
 
 While the server backend could potentially support a large number of formats for
 raw video files, CyTube is limited by the kinds of videos that can be played on
 modern browsers.  Without requiring special plugins, most HTML5 compliant
-browsers can only play .mp4 / H.264, WebM / VP8, WebM / VP9, and Ogg / Theora videos.
+browsers can only play .mp4 / H.264, .webm / VP8, .webm / VP9, and Ogg / Theora videos.
 See
 [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats#AutoCompatibilityTable)
 for a table of browser support.
@@ -111,7 +111,8 @@ provide smooth playback and prevent accidental clicks by channel moderators
 from interrupting the video for other people.  However, if you need to control
 the video, you can right click your name in the userlist and click "Give
 Leader".  While you are leader, you will be able to pause/unpause and seek the
-video.  When you're done, right click your name again and click "Take Leader".
+video.  When you're done, right click your name again and click "Take Leader". This  
+feature is disabled if you do not have the proper permission to use it.
 
 ## Why does every video come up as "youtube.com/devicesupport"?
 
@@ -132,7 +133,9 @@ adding it.
 CyTube channels are customizable with CSS.  Click on Channel Settings, then
 click the Edit drop down and click CSS.  Mozilla has an introductory tutorial
 about CSS
-[here](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started).
+[here](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started).  
+Another site that has a good tutorial for learning CSS is [W3Schools Online](https://www.w3schools.com/css/default.asp).  
+
 If you're not concerned about other customizations and just want a background
 image, you can use the following CSS:
 
