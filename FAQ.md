@@ -44,48 +44,47 @@ with common problems and questions.
 
 **Video Providers**
 
-  - YouTube:
+  * YouTube:
     * Single video: `https://www.youtube.com/watch?v=(video id)` or
       `https://youtu.be/(video id)`
     * Playlist: `https://www.youtube.com/playlist?list=(playlist id)`
-  - Vimeo
-  - Vid.me
-  - Streamable.com
-  - Dailymotion
-  - Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
+  * Vimeo
+  * Vid.me
+  * Streamable.com
+  * Dailymotion
+  * Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
-    * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
-
-### Google Drive userscript  
-
-    * You can find detailed installation instructions [here](https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0) for a userscript that gives the necessary functionality to play Google Drive media.
-
+    * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
+    * You can find detailed installation instructions [here]
+(https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0)
+ for a userscript that gives the necessary functionality to play Google Drive media.
+ 
 **Audio Providers**
 
-  - Soundcloud
+  * Soundcloud
 
 **Streaming Providers**
 
-  - Twitch
+  * Twitch
     * Recorded videos on Twitch are also supported
-  - Hitbox
-  - Livestream.com
-  - Ustream
-  - RTMP streams: `rtmp://(stream link)`
+  * Hitbox
+  * Livestream.com
+  * Ustream
+  * RTMP streams: `rtmp://(stream link)`
 
 **Misc**
 
-  - H.264 encoded .mp4 and .flv, VP8 / VP9 encoded WebM, and Ogg / Theora videos can
+  * H.264 encoded .mp4 and .flv, VP8 / VP9 encoded WebM, and Ogg / Theora videos can
     be added as a direct link to the video file.†
     * If you are trying to share a video that's on your computer, you will first
       need to upload it to a suitable host.  Unless you are running your own
       webserver (most public file hosting sites will not work), you are better
       off using one of the other video providers listed above.
-  - .mp3 and Ogg / Vorbis audio files can be added as a direct link to the audio
+  * .mp3 and Ogg / Vorbis audio files can be added as a direct link to the audio
     file.†
-  - `<iframe>` embeds from other websites can be embedded, however **these
+  * `<iframe>` embeds from other websites can be embedded, however **these
     cannot be synchronized**.
 
 † Direct links can only be added when ffmpeg is installed on the server and
