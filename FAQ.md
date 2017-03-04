@@ -19,7 +19,8 @@ Frequently Asked Questions
   * [Why don't chat and the video load when I join a
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
   * [How do I enable subtitles on Google Drive
-    videos?](#how-do-i-enable-subtitles-on-google-drive-videos)  
+    videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
+  * [Why do my Google Drive videos not play?](#wiki-why-do-my-google-drive-videos-not-play)  
 
 ### Don't see your question here?
 
@@ -56,6 +57,9 @@ with common problems and questions.
     * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
+
+### Google Drive userscript  
+
     * You can find detailed installation instructions [here](https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0) for a userscript that gives the necessary functionality to play Google Drive media.
 
 **Audio Providers**
