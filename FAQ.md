@@ -54,11 +54,12 @@ with common problems and questions.
   * Google Drive: `https://docs.google.com/file/d/(doc id)/edit` or
     `https://drive.google.com/open?id=(doc id)`
     * Find the video in your drive, right click it, click "Share...", then click
-      "Get shareable link".
-**As of July 2016, the decision was made to require users to install a userscript to view Google Drive-hosted video.**
-    * You can find detailed installation instructions [here]
+      "Get shareable link". 
+
+**Note:**  
+In August 2016, after numerous failures, the decision was made to phase out native support for Google Drive and require users to install a userscript to view Google Drive-hosted video.  Installation instructions can be found [here]
 (https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0)
- for a userscript that gives the necessary functionality to play Google Drive media.
+ for the userscript that gives the necessary functionality to play Google Drive media.
  
 **Audio Providers**
 
