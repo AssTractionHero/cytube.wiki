@@ -351,4 +351,4 @@ If you need help, you are encouraged to join the official CyTube support channel
 
 Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
 
-[Back to top](#wiki-table-of-contents)
+[Return to the Table of Contents for this page](#wiki-table-of-contents)
