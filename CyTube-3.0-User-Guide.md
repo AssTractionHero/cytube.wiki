@@ -18,7 +18,7 @@ Please consider scanning the [FAQ](https://github.com/AssTractionHero/cytube/wik
      4.2. [Playlist Controls](#wiki-playlist-controls)  
      4.3. [Playlist](#wiki-playlist)  
      4.4. [Poll Area](#wiki-poll-area)  
-     4.5. [Viewport Scaling] (#wiki-viewport-scaling)  
+     4.5. [Changing the Size of the Video Frame](#wiki-changing-the-size-of-the-video-frame)  
 5. [Channel Management](#wiki-channel-management)  
      5.1. [Registering a Channel](#wiki-registering-a-channel)  
      5.2. [Deleting a Channel](#wiki-deleting-a-channel)  
@@ -182,9 +182,9 @@ The poll area allows moderators to conduct polls.  When a moderator opens a poll
 
 The buttons next to each option will display the number of votes for that option.  If it displays **?**, the user that opened the poll has elected to hide the results until the poll is over.  
 
-### Viewport Scaling
+### Changing the Size of the Video Frame
 
-In early 2017, a feature was added to change the scaling of the video frame on a channel page. These buttons, **+** and **-**, located over the right side of the top of the video frame, control the size of it in relation to the chat pane. The **+** button increases the size of the video frame, **-** decreases the size.
+In early 2017, a feature was added that allows users to change the size of the video frame on a channel page. These buttons, **+** and **-**, located over the right side of the top of the video frame, control the size of it in relation to the chat pane. The **+** button increases the size of the video frame, **-** decreases the size.
 
 # Channel Management
 You must be logged in to your account to manage your channels.
