@@ -58,7 +58,7 @@ with common problems and questions.
 
 **Note:**  
 In August 2016, after numerous failures, the decision was made to phase out native support for Google Drive and require users to install a userscript to view Google Drive-hosted video.  Installation instructions can be found [here]
-(https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0)
+(https://github.com/AssTractionHero/cytube/blob/3.0/docs/gdrive-script-install.md)
  for the userscript that gives the necessary functionality to play Google Drive media.
  
 **Audio Providers**
