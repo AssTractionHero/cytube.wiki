@@ -26,7 +26,7 @@ Frequently Asked Questions
 
 You may also find more information here:
 
-[CyTube 3.0 Quick Reference](index.md)
+[CyTube 3.0 Quick Reference](index.md)  
 [CyTube 3.0 User Guide](https://github.com/AssTractionHero/cytube/blob/wiki/CyTube 3.0 User Guide)
 
 Community support for CyTube is provided on
