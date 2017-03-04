@@ -328,7 +328,7 @@ By default, channels come with a few default chat filters that can be used for f
   * `~~message~~` - ~~message~~
 
 #  Supported Media Providers
-See the [FAQ](https://github.com/calzoneman/sync/wiki/Frequently-Asked-Questions#which-media-providers-are-supported) for a list of supported media providers.
+See the [FAQ](https://github.com/AssTractionHero/cytube/wiki/FAQ#which-media-providers-are-supported) for a list of supported media providers.
 
 # Adding Subtitles to Google Drive Videos
 1. Upload your video to Google Drive.
