@@ -19,8 +19,7 @@ Frequently Asked Questions
   * [Why don't chat and the video load when I join a
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
   * [How do I enable subtitles on Google Drive
-    videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
-  * [What if I need more information?](#wiki-more-information)
+    videos?](#how-do-i-enable-subtitles-on-google-drive-videos)  
 
 ### Don't see your question here?
 
