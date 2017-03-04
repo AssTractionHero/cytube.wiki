@@ -3,25 +3,31 @@ Frequently Asked Questions
 
 ## Table of Contents
 
-  - [Which media providers are supported?](#which-media-providers-are-supported)
-  - [For direct links, why can't I add .mkv, .avi, or some other video
+  * [Which media providers are supported?](#which-media-providers-are-supported)
+  * [For direct links, why can't I add .mkv, .avi, or some other video
     format?](#for-direct-links-why-cant-i-add-mkv-avi-or-some-other-video-format)
-  - [Why can't I add a direct link from
+  * [Why can't I add a direct link from
     Putlocker?](#why-cant-i-add-a-direct-link-from-putlocker)
-  - [How do I pause or seek the video?](#how-do-i-pause-or-seek-the-video)
-  - [Why does every video come up as
+  * [How do I pause or seek the video?](#how-do-i-pause-or-seek-the-video)
+  * [Why does every video come up as
     "youtube.com/devicesupport"?](#why-does-every-video-come-up-as-youtubecomdevicesupport)
-  - [Can you add a new media provider?](#can-you-add-a-new-media-provider)
-  - [How can I set a background image/customize my
+  * [Can you add a new media provider?](#can-you-add-a-new-media-provider)
+  * [How can I set a background image/customize my
     channel?](#how-can-i-set-a-background-imagecustomize-my-channel)
-  - [Why does the video show "Video format or MIME type not
+  * [Why does the video show "Video format or MIME type not
     supported"?](#why-does-the-video-show-video-format-or-mime-type-not-supported)
-  - [Why don't chat and the video load when I join a
+  * [Why don't chat and the video load when I join a
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
-  - [How do I enable subtitles on Google Drive
+  * [How do I enable subtitles on Google Drive
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
+  * [What if I need more information?](#wiki-more-information)
 
 ### Don't see your question here?
+
+You may also find more information here:
+
+[CyTube 3.0 Quick Reference](index.md)
+[CyTube 3.0 User Guide](https://github.com/AssTractionHero/cytube/blob/wiki/CyTube 3.0 User Guide)
 
 Community support for CyTube is provided on
 [6IRC](http://webchat.6irc.net/?channels=cytube).  Please be patient; users in
@@ -171,3 +177,4 @@ As of July 28th, 2015, it is now possible to use Google Drive subtitles on
 CyTube.  Please see
 [here](https://github.com/calzoneman/sync/blob/3.0/docs/google-drive-subtitles.md)
 for instructions on adding subtitles to your Google Drive videos.
+
