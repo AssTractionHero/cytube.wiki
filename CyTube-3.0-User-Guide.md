@@ -350,3 +350,5 @@ An additional userscript must be installed in a browser host extension / add-on 
 If you need help, you are encouraged to join the official CyTube support channel in IRC at [irc.6irc.net#cytube](http://webchat.6irc.net/?channels=cytube).  calzoneman is the developer, nuclearace is a CyTube admin, and many other people in the channel can help with common questions.
 
 Please be patient; users in the support channel may not be able respond immediately. Most of the users in the channel are in the United States, so if you have trouble getting a response please try to come during USA daytime hours.
+
+[Back to top](#wiki-table-of-contents)
