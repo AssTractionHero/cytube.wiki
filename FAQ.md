@@ -20,8 +20,7 @@ Frequently Asked Questions
     channel?](#why-dont-chat-and-the-video-load-when-i-join-a-channel)
   * [How do I enable subtitles on Google Drive
     videos?](#how-do-i-enable-subtitles-on-google-drive-videos)
-  * [Why do my Google Drive videos not play?](#wiki-why-do-my-google-drive-videos-not-play)  
-
+  
 ### Don't see your question here?
 
 You may also find more information here:
