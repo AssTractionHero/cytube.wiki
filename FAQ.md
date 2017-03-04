@@ -56,7 +56,7 @@ with common problems and questions.
     `https://drive.google.com/open?id=(doc id)`
     * Find the video in your drive, right click it, click "Share...", then click
       "Get shareable link".
-    * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky flash player solution that may or may not work for you.
+    * As of 14 September 2015, Google has made a breaking change and Google Drive videos on CyTube use a hacky Flash player solution that may or may not work for you.
     * You can find detailed installation instructions [here]
 (https://github.com/AssTractionHero/cytube/wiki/CyTube Google Drive Userscript Installation Guide 2.0)
  for a userscript that gives the necessary functionality to play Google Drive media.
