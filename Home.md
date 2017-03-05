@@ -22,12 +22,12 @@ This is a page that lists some of the common questions about the functions and u
 ## CyTube 3.0 Wiki
 This is a more comprehensive guide to the features of CyTube 3.0.
 
-[CyTube 3.0 Wiki](https://github.com/AssTractionHero/cytube/blob/docs/3.0/cytube-3-wiki.md)
+[CyTube 3.0 Wiki](https://github.com/AssTractionHero/cytube/blob/3.0/docs/cytube-3-wiki.md)
 
 ## Google Drive Userscript Installation Guide
 This an installation guide for a userscript for CyTube that's necessary to play media hosted on Google Drive.  
 
-[Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/blob/cytube/3.0/docs/gdrive-script-install.md)
+[Google Drive Userscript Installation Guide](https://github.com/AssTractionHero/cytube/blob/3.0/docs/gdrive-script-install.md)
 
 ## FAQ
 
