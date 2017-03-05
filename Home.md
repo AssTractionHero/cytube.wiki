@@ -17,7 +17,7 @@ The purpose of this wiki is mainly to be used as a sandbox for wiki pages that m
 
 This is a page that lists some of the common questions about the functions and usage of CyTube 3.0.
 
-[CyTube 3.0 User Guide](https://github.com/AssTractionHero/cytube/blob/3.0/docs/index.md)
+[CyTube 3.0 User Guide](index.md)
 
 ## CyTube 3.0 Wiki
 This is a more comprehensive guide to the features of CyTube 3.0.
@@ -33,4 +33,4 @@ This an installation guide for a userscript for CyTube that's necessary to play 
 
 This page lists the most frequently asked questions in relation to the functions of CyTube 3.0.
 
-[FAQ](https://github.com/AssTractionHero/blob/cytube/3.0/docs/frequently-asked-questions.md)
+[FAQ](https://github.com/AssTractionHero/cytube/blob/3.0/docs/frequently-asked-questions.md)
